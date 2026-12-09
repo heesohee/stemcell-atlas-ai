@@ -1,0 +1,18 @@
+[project]
+name = "stemcell-atlas-ai"
+version = "0.1.0"
+description = "줄기세포 전사체 분석 · 인터랙티브 데이터 탐색 · 머신러닝 기반 세포 운명 예측"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { file = "LICENSE" }
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+# 이 파일은 저장소 루트의 표식이기도 하다.
+# 스크립트는 상위로 올라가며 pyproject.toml 을 찾아 루트를 정하고 <루트>/src 를 경로에 넣는다.
+# src/paths.py 의 docstring 참고.

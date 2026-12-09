@@ -1,0 +1,91 @@
+# research 주분석 정의. 값을 바꾸면 dataset → analysis → modeling 순서로 다시 돌린다.
+# 데이터셋은 data/metadata/datasets.csv 의 id로만 가리킨다.
+
+# 지금 진행하는 트랙 (docs/design.md). F: 배양 조건 → 세포 구성
+active_track: F
+
+# ─────────────────────────────────────────────────────────────────────────────
+# 세부 연구 7개 (README §2). 메인 주제:
+#   Transcriptomic Landscape and Machine Learning-Based Prediction of
+#   Stem Cell Differentiation
+# 각 연구의 범위·가설은 실행 전에 여기 적고, 결과를 본 뒤 바꾸지 않는다.
+# ─────────────────────────────────────────────────────────────────────────────
+studies:
+  S1:
+    name: 줄기세포 분화 단계 예측
+    method: [DEG, pseudotime]
+    ml: classification
+    stages: ["03", "05"]
+    target: class                 # stem_progenitor / proliferating / transitional / differentiated
+    status: 진행 중               # T00 기준선 완료, T01 보류(라벨 포화)
+  S2:
+    name: Stemness 정량화
+    method: [gene_signature, pathway]
+    ml: regression
+    stages: ["04", "05"]
+    target: stem_progenitor_fraction
+    note: 입력 유전자로 계산한 점수를 목표로 쓰면 독립적 참값이 아니다 — 04/signatures/README.md
+    status: 계획
+  S3:
+    name: 세포 운명 결정 인자 발굴
+    method: [GRN, trajectory]
+    ml: feature_selection
+    stages: ["04", "06"]
+    status: 계획
+  S4:
+    name: iPSC와 ESC의 특성 비교
+    method: [DEG, clustering]
+    ml: classification
+    stages: ["03", "05"]
+    note: 카탈로그 stem_cell_source 로 나눈다 (PSC-iPSC 32 · PSC-ESC 15)
+    status: 계획
+  S5:
+    name: 분화 과정의 전사체 변화
+    method: [time_series]
+    ml: temporal_modeling
+    stages: ["03", "05"]
+    note: HRT-06(d4~m12) · LUN-17(d1/6/21) 이 이미 시계열이다
+    status: 계획
+  S6:
+    name: 조직별 줄기세포 이질성
+    method: [scRNA_integration]
+    ml: representation_learning
+    stages: ["03", "05"]
+    status: 계획
+  S7:
+    name: 미분화 세포 탐지
+    method: [cell_annotation]
+    ml: anomaly_detection
+    stages: ["03", "06"]
+    note: 잔존 미분화 세포는 세포치료 출하 판정 항목 — 상업적 연결이 가장 직접적이다
+    status: 계획
+
+tracks:
+  F:   # 성장인자 · 배양 조건 → 세포 구성. bulk 먼저, scRNA로 디컨볼루션 검증
+    stage1_bulk: [STO-01, LIV-01]        # 위 오가노이드 배지 7종 (bulk) · 간모세포 Wnt3a/R-spondin 2x2
+    stage2_paired_sc: [STO-02]           # STO-01과 같은 연구의 scRNA-seq
+    stage2_reference: [END-01]           # HEOCA (내배엽 오가노이드 아틀라스)
+    stage3_model: [BRN-05]               # 신경 오가노이드 morphogen 스크린 (조건 수가 많음)
+    # 중점 조직별 먼저 볼 데이터 (data/metadata/README.md)
+    focus:
+      lung: [LUN-17, LUN-05, LUN-06, LUN-09]
+      liver: [LIV-03, LIV-04, LIV-05, LIV-09]
+      heart: [HRT-06, HRT-03, HRT-04, HRT-05]
+      skeletal_muscle: [SKM-03, SKM-02]
+      bone_cartilage: [BON-01, BON-02]
+  A:   # iPSC 세포주 분화 효율
+    train: [BRN-01, PSC-02]
+    features: [PSC-01]
+  B:   # 단일세포 운명
+    train: [BLD-01, PSC-03]
+
+# 외부 검증 데이터셋. 모델링 결과를 보기 전에 정하고, 학습 · 선별 · 튜닝 어디에도 쓰지 않는다.
+# 마지막 후보 하나에만 한 번 적용한다. (아직 미정 — 트랙 시작 전에 기입)
+external_datasets: []
+
+# 평가 단위: 같은 연구(study) · 분화 풀(pool) · 클론(clone)이 학습과 평가에 나뉘어 들어가지 않게 한다
+cv:
+  group_by: study        # F: study · A: pool · B: clone
+  min_groups: 3
+
+seed: 20261130

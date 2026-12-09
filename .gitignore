@@ -227,39 +227,51 @@ __marimo__/
 # ──────────────────────────────────────────────────────────────
 
 # 입력 데이터 (01_data_discovery/fetch.sh 로 내려받는다) · 모든 산출물 (스크립트로 재생성)
-.input/
-.output/
 
-# 위쪽 Python 템플릿의 build/ · lib/ 규칙이 우리 소스 폴더를 먹지 않게 되살린다
-!02_dataset_dashboard/build/
-!02_dataset_dashboard/build/**
-02_dataset_dashboard/build/__pycache__/
+# ── 프로젝트 규칙 (README §11) ───────────────────────────────────────────────
+# 대용량 행렬 · FASTQ · H5AD · 모델 가중치는 Git 밖에 둔다.
+# manifest · 스키마 · KB 매핑 · 설정 · 소규모 결과물은 Git 에서 관리한다.
+/data/raw/
+/data/processed/
+/results/
+models/*.pt
+models/*.pth
+models/*.joblib
 
-# 완성 HTML 은 추적하지 않는다. 단 아래 둘은 소스라 추적한다:
-#  - 07_research_portal/docs/*.html        한장 보고서 PDF 를 만드는 원본
-#  - 02_dataset_dashboard/app/static/*.html 대시보드 UI
-*.html
-!*_template.html
-!07_research_portal/docs/*.html
-!02_dataset_dashboard/app/static/*.html
+# MLflow
+mlruns/
+mlartifacts/
+infrastructure/mlflow/
+mlflow.db
+mlflow.db-*
 
-# 대시보드 스냅샷은 산출물 (build_snapshot.py 로 재생성)
-catalog_snapshot_*.html
+# 지식베이스 로컬 캐시 (온톨로지 원본은 내려받아 쓴다)
+knowledge_base/ontologies/*.obo
+knowledge_base/ontologies/*.owl
+*.duckdb
+*.duckdb.wal
 
-# 큰 행렬 · 원시 데이터는 Git 밖에 둔다 (README §4)
+# 데이터 포맷
 *.h5ad
 *.h5
 *.csv.gz
+*.fastq.gz
+*.bam
 *.tar
 *.rds
 
-# R / macOS
+# 예외 — 저장소가 소유하는 것
+!data/metadata/*.csv
+!data/manifests/*
+!experiments/**/results/*.csv
+!experiments/**/results/*.json
+!dashboard/static/*.html
+!docs/*.html
+
+# 스냅샷 · 임시
+catalog_snapshot_*.html
 .Rhistory
 .RData
 .DS_Store
 ~$*
-
-# Claude Code 개인 설정
-
-# MLflow 가 실행 폴더에 흩뿌릴 때를 대비 (정상 저장소는 .output/mlflow/)
-mlruns/
+.env
