@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>줄기세포 오가노이드 ML 연구 디자인</title>
+<style>
+  @page { size: A4 portrait; margin: 9.5mm 10mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 8.1pt; line-height: 1.4; color: #1a1a1a; -webkit-print-color-adjust: exact;
+  }
+  .head { display: flex; align-items: baseline; border-bottom: 2.2px solid #1f3864;
+          padding-bottom: 4px; margin-bottom: 6px; }
+  .head h1 { font-size: 15pt; margin: 0; color: #12264d; letter-spacing: -0.4px; }
+  .head .sub { margin-left: 7px; font-size: 8pt; color: #5a6b85; }
+  .head .meta { margin-left: auto; font-size: 7.2pt; color: #667; text-align: right; }
+
+  .q { background: #12264d; color: #fff; padding: 6px 9px; margin-bottom: 7px; }
+  .q .lab { font-size: 6.8pt; letter-spacing: 1.2px; color: #9fb6d8; display: block; margin-bottom: 1px; }
+  .q p { margin: 0; font-size: 10pt; font-weight: 700; letter-spacing: -0.2px; }
+  .q .why { margin-top: 3px; font-size: 7.4pt; color: #c8d6ea; font-weight: 400; }
+
+  .cols { column-count: 2; column-gap: 6.5mm; column-fill: balance; }
+  section { break-inside: avoid; margin-bottom: 7px; }
+  h2 { font-size: 9.2pt; color: #1b5fa8; margin: 0 0 3px; display: flex; align-items: center; gap: 4px; }
+  h2 .n { flex: none; width: 13px; height: 13px; border-radius: 50%; background: #1b5fa8; color: #fff;
+          font-size: 6.8pt; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+  p { margin: 0 0 3px; }
+  ul { margin: 0 0 3px; padding-left: 11px; }
+  li { margin-bottom: 1.5px; }
+  b, strong { color: #0d2b52; }
+  .hl  { background: #eef4fb; border-left: 2.5px solid #1b5fa8; padding: 4px 6px; margin: 3px 0; }
+  .warn{ background: #fdf3e7; border-left: 2.5px solid #c47d26; padding: 4px 6px; margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 3px 0; font-size: 7.5pt; }
+  th { background: #1f3864; color: #fff; text-align: left; padding: 2.4px 4px; font-weight: 600; }
+  td { padding: 2.4px 4px; border-bottom: 1px solid #dde3ea; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  .num { text-align: right; white-space: nowrap; }
+  .ok { color: #1d7a3e; font-weight: 700; }
+  .bad { color: #c0392b; font-weight: 700; }
+  .dim { color: #667; }
+  .note { font-size: 7.2pt; color: #667; margin-top: 2px; }
+
+  /* 파이프라인 도식 */
+  .flow { margin: 4px 0 2px; }
+  .frow { display: flex; align-items: stretch; gap: 3px; margin-bottom: 3px; }
+  .box { flex: 1; border: 1px solid #b9c7da; background: #f7f9fc; padding: 3px 4px; font-size: 7.1pt; line-height: 1.3; }
+  .box .t { display: block; font-weight: 700; color: #12264d; font-size: 7.3pt; }
+  .box.x { background: #eef4fb; border-color: #1b5fa8; }
+  .box.y { background: #eaf5ee; border-color: #1d7a3e; }
+  .arrow { flex: none; width: 13px; display: flex; align-items: center; justify-content: center;
+           color: #1b5fa8; font-weight: 700; font-size: 9pt; }
+
+  /* 성능 축 막대 */
+  .scale { margin: 4px 0 1px; }
+  .srow { display: flex; align-items: center; gap: 5px; margin-bottom: 2.5px; }
+  .srow .lab { width: 92px; flex: none; font-size: 7.2pt; }
+  .srow .track { flex: 1; height: 11px; background: #eef1f5; position: relative; display: block; overflow: hidden; }
+  .srow .fill { display: block; height: 100%; }
+  .srow .val { width: 32px; flex: none; text-align: right; font-size: 7.2pt; font-weight: 700; }
+
+  .foot { border-top: 1px solid #c9d2dd; margin-top: 6px; padding-top: 4px;
+          display: flex; font-size: 6.9pt; color: #778; }
+  .foot .r { margin-left: auto; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <h1>줄기세포 오가노이드 ML</h1>
+  <span class="sub">연구 디자인 한 장 요약</span>
+  <div class="meta">내부용 · 2026-12-01 · v0.1<br>트랙 F · 기준선 확정 단계</div>
+</div>
+
+<div class="q">
+  <span class="lab">RESEARCH QUESTION</span>
+  <p>배양 조건을 바꾸면 오가노이드에 어떤 세포가 얼마나 생기는가 — 키워 보기 전에 맞힐 수 있나?</p>
+  <div class="why">지금은 2~4주를 키워야 실패를 안다. 라벨이 실험으로 정해져 있고(조성은 세면 된다),
+  공개 데이터가 있고, 맞히면 바로 쓸모가 있다(배지 설계 · 공정 QC · 세포주 선별).</div>
+</div>
+
+<div class="cols">
+
+<section>
+  <h2><span class="n">1</span>설계의 출발점: 두 가지 언어 문제</h2>
+  <p>조건→조성을 조직을 가로질러 배우려면 <b>입력과 출력 모두에 공통 언어</b>가 필요하다. 둘 다 원래는 없다.</p>
+  <table>
+    <tr><th>문제</th><th>이 연구의 답</th></tr>
+    <tr><td>배지 이름이 연구마다 제각각<br><span class="dim">ENR · CK+DCI · NRC · 3F…</span></td>
+        <td><b>신호 경로 수준</b>으로 바꿔 적는다. 간의 'Wnt3a 제거'와 심장의 'CHIR 투여'가 같은 <b>Wnt 축</b>에 온다</td></tr>
+    <tr><td>세포 유형 이름이 조직마다 다름<br><span class="dim">pit · AT2 · cardiomyocyte…</span></td>
+        <td><b>추상 class 4단계</b>로 묶는다. 조직이 달라도 "얼마나 분화했나"는 비교된다</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="n">2</span>입력 X — 대조군 대비 경로 변화</h2>
+  <p>배지 전체 조성은 논문을 봐야 알지만, <b>"무엇을 바꿨나"</b>는 그 연구의 대조군만 정하면 결정된다.
+  그래서 절대값이 아니라 <b>delta</b>로 적는다.</p>
+  <div class="flow">
+    <div class="frow">
+      <div class="box"><span class="t">media.csv</span>논문에서 받아적은 배지 성분표</div>
+      <div class="arrow">+</div>
+      <div class="box"><span class="t">pathway_map.csv</span>성분 → 경로 · 부호</div>
+    </div>
+    <div class="frow">
+      <div class="box x"><span class="t">= 경로 delta 16열 + 일수 1 + 배양 형식 5 + 노출 1 &nbsp;→&nbsp; X (23 특징)</span>
+      d_wnt · d_bmp · d_rspo · d_egf · d_tgfb · d_fgf · d_ra · d_camp · d_gc … / f_logday · f_fmt_* · f_smoke</div>
+    </div>
+  </div>
+  <div class="hl">
+    <p style="margin:0"><b>손으로 적지 않고 유도한다.</b> 경로 상태 = 성분 효과의 합, delta = 조건 − 대조군.
+    사람이 값을 직접 쓰면 실수가 섞이고, 결과를 본 뒤 고치면 순환 논증이 된다.</p>
+  </div>
+  <p class="note">부호는 분자가 아니라 <b>경로 활성</b> 기준이다 — 억제제(Noggin)를 <u>빼면</u> 그 경로는 올라가므로 +1.</p>
+</section>
+
+<section>
+  <h2><span class="n">3</span>출력 Y — 조직을 가로지르는 축</h2>
+  <div class="flow">
+    <div class="frow">
+      <div class="box y"><span class="t">stem_progenitor</span>미분화 · 전구</div>
+      <div class="arrow">›</div>
+      <div class="box y"><span class="t">proliferating</span>분열 중</div>
+      <div class="arrow">›</div>
+      <div class="box y"><span class="t">transitional</span>중간</div>
+      <div class="arrow">›</div>
+      <div class="box y"><span class="t">differentiated</span>성숙</div>
+    </div>
+  </div>
+  <p>라벨은 <b>scRNA-seq에서 직접 센 비율</b>이다. 조직별 마커는 <code>catalog/celltype_map.csv</code>가 쥐고 있고,
+  조직이 늘어도 코드는 그대로다.</p>
+  <table>
+    <tr><th>타겟</th><th>범위</th><th class="num">쓰임</th></tr>
+    <tr><td><b>class</b> (4단계)</td><td>조직 공통</td><td class="num ok">주 타겟</td></tr>
+    <tr><td>composition (세포 유형)</td><td>조직 1개 안에서만</td><td class="num dim">보조</td></tr>
+  </table>
+  <p class="note">조직을 섞어 composition을 쓰면 Y가 대부분 0인 희소 행렬이 되고 기준선 상관이 0 근처로 떨어진다(실측 r 0.013). 코드가 경고를 낸다.</p>
+</section>
+
+<section>
+  <h2><span class="n">4</span>자료 — 조건이 표본 단위</h2>
+  <p>표본 1개 = <b>조건</b> = 연구 × 배지 × 배양 형식 × 시점.</p>
+  <table>
+    <tr><th>연구</th><th>조직</th><th>바뀌는 것</th><th class="num">조건</th></tr>
+    <tr><td>STO-02</td><td>위</td><td>배지 7종 (사람·생쥐)</td><td class="num">10</td></tr>
+    <tr><td>LUN-17</td><td>폐</td><td>배지 × 시점</td><td class="num">6</td></tr>
+    <tr><td>LUN-06</td><td>폐</td><td>배양 형식 · 담배연기</td><td class="num">4</td></tr>
+    <tr><td>HRT-06</td><td>심장</td><td>형식 × 계통 × 시점</td><td class="num">35</td></tr>
+    <tr><td colspan="3"><b>합계</b> — 독립 연구 4 · 조직 3</td><td class="num"><b>54</b></td></tr>
+  </table>
+  <p class="note">배경 카탈로그는 공개 데이터 <b>108개</b>(14개 조직, accession 전수 조회 확인). 위 4개는 조성 라벨까지 확보한 것.</p>
+</section>
+
+<section>
+  <h2><span class="n">5</span>평가 프로토콜 — 먼저 못 박는다</h2>
+  <table>
+    <tr><td style="width:62px"><b>분할</b></td><td><b>leave-one-study-out</b> — 한 연구를 통째로 빼고 학습. 연구가 배치·프로토콜·종과 얽혀 있어 조건 단위로 나누면 샌다</td></tr>
+    <tr><td><b>지표</b></td><td>조건별 <b>MAE</b> 평균 (보조: Pearson r, 최대 유형 오차)</td></tr>
+    <tr><td><b>기준선</b></td><td>T00 = 학습 없는 두 방법 중 나은 쪽<br>B0 대조군 그대로 · B1 전체 평균(leave-one-out)</td></tr>
+  </table>
+  <div class="scale">
+    <div class="srow"><span class="lab">달성 가능한 하한</span><span class="track"><span class="fill" style="width:0.5%;background:#1d7a3e"></span></span><span class="val ok">0.000</span></div>
+    <div class="srow"><span class="lab">성공선 (−15%)</span><span class="track"><span class="fill" style="width:85%;background:#c47d26"></span></span><span class="val" style="color:#c47d26">0.1057</span></div>
+    <div class="srow"><span class="lab">T00 기준선</span><span class="track"><span class="fill" style="width:100%;background:#1f3864"></span></span><span class="val">0.1244</span></div>
+  </div>
+  <p class="note">하한 0.000 = 특징 벡터가 같은 조건이 하나도 없다(54개 조건 → 서로 다른 벡터 54개).
+  기준선과 완전 예측 사이 <b>전부가 모델의 몫</b>이라는 뜻이다.</p>
+  <div class="hl">
+    <p style="margin:0"><b>성공 기준 (셋 다 만족해야 함):</b>
+    ① MAE가 T00보다 15% 이상 낮다 ② 평가 조건 <b>과반</b>에서 T00 이상 ③ 라벨 순열 1,000회에서 <b>p &lt; 0.05</b></p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">6</span>사전 등록 규칙</h2>
+  <ul>
+    <li><b>실행 전에 쓴다.</b> 가설 · 지표 · 비교 기준 · 성공 기준을 Trial README에 먼저 적고, 결과를 본 뒤 바꾸지 않는다</li>
+    <li><b>최소 자료</b>: 조건 30 · 독립 연구 4를 못 채우면 모델 성능 수치를 결론으로 쓰지 않는다
+        <span class="ok">→ 54 · 4 로 충족</span></li>
+    <li><b>외부 검증셋은 잠가 둔다</b> — 마지막 후보 하나에만 한 번 적용</li>
+    <li><b>실패도 남긴다</b> — 접은 가설과 틀린 판단을 지우지 않는다</li>
+    <li>모든 Trial은 <b>MLflow</b>에 기록 (<code>01-baseline · 02-improve · 03-pipeline</code>)</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">7</span>이미 접은 가설 — 설계가 바뀐 지점</h2>
+  <div class="warn">
+    <p style="margin:0"><b>F2: 값싼 bulk로 세포 구성을 추정한다</b> → <b class="bad">기각</b>.
+    같은 연구에 bulk와 scRNA가 모두 있는 드문 데이터로 시험했더니 추정 오차(MAE 0.156)가
+    재려는 변화량(0.064)보다 2.4배 컸다. "대조군과 같다고 찍기"조차 6개 중 5개에서 이겼다.
+    원인은 알고리즘이 아니라 <b>참조 품질</b> — 세포 유형 프로필이 서로 r 0.87~0.97로 닮았다.</p>
+  </div>
+  <p><b>바뀐 설계:</b> 조성 라벨은 <b>scRNA에서 직접</b> 센다. bulk는 조성이 아니라
+  <b>조건별 반응 시그니처</b>(DEG)에 쓴다 — 그쪽은 교과서 표적으로 검증됐다(Wnt 17/17 · BMP 23/23).</p>
+</section>
+
+<section>
+  <h2><span class="n">8</span>알려진 위험</h2>
+  <table>
+    <tr><th>위험</th><th>대응</th></tr>
+    <tr><td>연구가 4개뿐 — leave-one-study-out 폴드가 4개</td><td>신뢰구간을 함께 보고. 연구 추가가 최우선</td></tr>
+    <tr><td>특징 23 vs 조건 54 — 여전히 빠듯하다</td><td>정규화 선형부터. 특징 축소안 함께 검토</td></tr>
+    <tr><td>LUN-17 배치 교란 — 초기 시점에서 처리군이 배치와 완전히 겹침</td><td>배치를 공변량으로 넣거나 day 21만 사용</td></tr>
+    <tr><td>주석이 마커 argmax — 군집화 기반이 아님</td><td>양성 대조로 검증(1차 성체 AT2 → differentiated 0.92). scanpy 도입은 선택지</td></tr>
+    <tr><td>경로 지도가 사람이 만든 가정</td><td>발현 주축과의 상관으로 검증(d_bmp r=−0.93 · d_wnt r=−0.84)</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="n">9</span>지금 위치와 다음 한 걸음</h2>
+  <table>
+    <tr><td style="width:40px"><b class="ok">완료</b></td><td>카탈로그 108 · 경로 인코딩 · DEG 검증 · scRNA 조성 라벨 54조건 · <b>T00 기준선 0.1244</b></td></tr>
+    <tr><td><b>다음</b></td><td><b>T01</b> — 조성 자체가 아니라 <b>대조군 대비 변화(Δ)</b>를 맞힌다.
+        입력 delta가 이미 대조군 기준이라 자연스럽고, B0(Δ=0으로 찍기)와 바로 비교된다</td></tr>
+    <tr><td><b>이후</b></td><td>연구 수 확대(간 · 골격근 · 뼈) → 해석(어느 경로가 어느 단계를 움직이나) → 조건 추천</td></tr>
+  </table>
+</section>
+
+</div>
+
+<div class="foot">
+  <span>설계 원문 docs/design.md · 기준선 research/improve/T00_baseline · 카탈로그 catalog/README.md · 추적 MLflow</span>
+  <span class="r">내부용</span>
+</div>
+
+</body>
+</html>

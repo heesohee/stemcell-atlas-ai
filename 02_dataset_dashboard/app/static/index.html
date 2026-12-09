@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>줄기세포 데이터셋 카탈로그</title>
+<style>
+  :root {
+    color-scheme: light only;
+    --navy:#12264d; --blue:#1b5fa8; --line:#dde3ea; --bg:#f7f9fc;
+    --ok:#1d7a3e; --warn:#c47d26; --bad:#c0392b; --dim:#667;
+  }
+  * { box-sizing: border-box; }
+  html, body { background:#fff; }
+  body {
+    margin:0; font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    font-size:13px; line-height:1.45; color:#1a1a1a;
+  }
+  a { color:var(--blue); }
+
+  header { border-bottom:2px solid var(--navy); padding:10px 16px; display:flex;
+           align-items:baseline; gap:10px; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; color:var(--navy); letter-spacing:-.3px; }
+  header .sub { color:var(--dim); font-size:12px; }
+  header .counts { margin-left:auto; display:flex; gap:14px; font-size:12px; }
+  header .counts b { color:var(--navy); font-size:15px; }
+
+  nav.tabs { display:flex; gap:2px; padding:0 16px; border-bottom:1px solid var(--line);
+             background:var(--bg); }
+  nav.tabs button { border:1px solid transparent; border-bottom:none; background:none;
+    padding:7px 14px; font-size:13px; cursor:pointer; color:var(--dim); font-family:inherit; }
+  nav.tabs button.on { background:#fff; border-color:var(--line); color:var(--navy);
+    font-weight:700; margin-bottom:-1px; }
+
+  .wrap { display:none; }
+  .wrap.on { display:block; }
+
+  .bar { padding:9px 16px; display:flex; gap:7px; flex-wrap:wrap; align-items:center;
+         border-bottom:1px solid var(--line); }
+  .bar select, .bar input { font-family:inherit; font-size:12px; padding:3px 6px;
+         border:1px solid #c3cdda; background:#fff; }
+  .bar input { width:190px; }
+  .bar .n { margin-left:auto; color:var(--dim); font-size:12px; }
+  .bar button.reset { font-family:inherit; font-size:12px; padding:3px 9px; cursor:pointer;
+         border:1px solid #c3cdda; background:#fff; }
+
+  .split { display:flex; align-items:flex-start; }
+  .list { flex:1 1 auto; min-width:0; overflow-x:auto; }
+  aside { flex:0 0 380px; border-left:1px solid var(--line); padding:12px 14px;
+          position:sticky; top:0; max-height:100vh; overflow-y:auto; }
+  @media (max-width:980px){ .split{display:block} aside{position:static;max-height:none;
+          border-left:none;border-top:1px solid var(--line);flex-basis:auto} }
+
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  thead th { position:sticky; top:0; background:var(--navy); color:#fff; text-align:left;
+             padding:5px 8px; font-weight:600; white-space:nowrap; cursor:pointer; }
+  thead th:hover { background:#1d3765; }
+  tbody td { padding:4px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tbody tr { cursor:pointer; }
+  tbody tr:hover { background:#eef4fb; }
+  tbody tr.sel { background:#e3eefb; box-shadow:inset 3px 0 0 var(--blue); }
+  td.id { font-weight:700; color:var(--navy); white-space:nowrap; }
+  td.clip { max-width:330px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px;
+         vertical-align:1px; }
+  .s-labelled .dot { background:var(--ok); }
+  .s-curated .dot { background:#1b5fa8; }
+  .s-downloaded .dot { background:var(--warn); }
+  .s-catalog .dot { background:#c3cdda; }
+
+  .chip { display:inline-block; padding:0 6px; border-radius:9px; font-size:11px;
+          background:#eef1f5; color:#44506a; white-space:nowrap; }
+  .chip.sc { background:#e7f1fb; color:#1b5fa8; }
+  .chip.bulk { background:#f1eef8; color:#5b4a8a; }
+
+  aside h2 { font-size:14px; margin:0 0 6px; color:var(--blue); }
+  aside .empty { color:var(--dim); font-size:12px; }
+  aside dl { display:grid; grid-template-columns:86px 1fr; gap:3px 8px; margin:0 0 10px;
+             font-size:12px; }
+  aside dt { color:var(--dim); }
+  aside dd { margin:0; word-break:break-word; }
+  aside h3 { font-size:12px; margin:10px 0 4px; color:var(--navy);
+             border-top:1px solid var(--line); padding-top:7px; }
+  aside table { font-size:11px; }
+  aside thead th { position:static; padding:3px 5px; font-size:11px; }
+  aside tbody td { padding:3px 5px; }
+
+  .tiles { display:flex; flex-wrap:wrap; gap:8px; padding:12px 16px; }
+  .tile { border:1px solid var(--line); padding:7px 11px; min-width:104px; }
+  .tile .k { font-size:11px; color:var(--dim); }
+  .tile .v { font-size:19px; font-weight:700; color:var(--navy); }
+  .tile .v small { font-size:11px; font-weight:400; color:var(--dim); }
+
+  section.panel { padding:4px 16px 20px; }
+  section.panel h2 { font-size:14px; color:var(--blue); margin:16px 0 6px; }
+  section.panel p { margin:0 0 7px; max-width:860px; }
+  .note { color:var(--dim); font-size:12px; }
+  code { background:#f2f5f9; padding:0 4px; font-size:12px; }
+  .barrow { display:flex; align-items:center; gap:8px; margin-bottom:4px; max-width:620px; }
+  .barrow .lab { width:122px; flex:none; font-size:12px; }
+  .barrow .track { flex:1; height:13px; background:#eef1f5; }
+  .barrow .fill { height:100%; display:block; }
+  .barrow .val { width:52px; text-align:right; font-weight:700; font-size:12px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>줄기세포 데이터셋 카탈로그</h1>
+  <span class="sub">조건 → 세포 구성 예측 (트랙 F)</span>
+  <div class="counts">
+    <span>전체 <b id="cNall">–</b></span>
+    <span>내려받음 <b id="cNdl">–</b></span>
+    <span>조건 큐레이션 <b id="cNcur">–</b></span>
+    <span>조성 라벨 <b id="cNlab">–</b></span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="on" data-tab="catalog">데이터셋 카탈로그</button>
+  <button data-tab="status">모델링 현황</button>
+</nav>
+
+<!-- ───────── 탭 1: 카탈로그 ───────── -->
+<div class="wrap on" id="tab-catalog">
+  <div class="bar">
+    <select id="fTissue"><option value="">조직 전체</option></select>
+    <select id="fSource"><option value="">줄기세포 출처 전체</option></select>
+    <select id="fCulture"><option value="">배양 형태 전체</option></select>
+    <select id="fModality"><option value="">모달리티 전체</option></select>
+    <select id="fState">
+      <option value="">상태 전체</option>
+      <option value="labelled">조성 라벨 확보</option>
+      <option value="curated">조건 큐레이션</option>
+      <option value="downloaded">내려받음</option>
+      <option value="catalog">카탈로그만</option>
+    </select>
+    <input id="fQ" placeholder="id · 조건 · accession 검색">
+    <button class="reset" id="fReset">초기화</button>
+    <span class="n" id="shown"></span>
+  </div>
+
+  <div class="split">
+    <div class="list">
+      <table id="tbl">
+        <thead><tr>
+          <th data-k="id">ID</th>
+          <th data-k="tissue">조직</th>
+          <th data-k="stem_cell_source">출처</th>
+          <th data-k="culture_type">배양</th>
+          <th data-k="species">종</th>
+          <th data-k="modality">모달리티</th>
+          <th data-k="varied_conditions_or_ml_label">바뀌는 조건 / 라벨</th>
+          <th data-k="track">트랙</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <aside id="detail"><p class="empty">행을 누르면 상세가 나온다.</p></aside>
+  </div>
+</div>
+
+<!-- ───────── 탭 2: 모델링 현황 ───────── -->
+<div class="wrap" id="tab-status">
+  <div class="tiles" id="tiles"></div>
+  <section class="panel" id="statusBody"></section>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const STATE_KO = {labelled:"조성 라벨 확보", curated:"조건 큐레이션", downloaded:"내려받음", catalog:"카탈로그만"};
+
+// 스냅샷(build_snapshot.py)이 이 함수를 내장 조회로 바꿔치기한다.
+async function api(path){ const r = await fetch(path); if(!r.ok) throw new Error(path); return r.json(); }
+
+let ALL = [], VIEW = [], SEL = null, SORT = {k:"id", dir:1};
+
+function modalityChip(m){
+  const s = String(m||"");
+  const cls = /sc?RNA|snRNA|single/i.test(s) ? "sc" : (/bulk|array|TPM/i.test(s) ? "bulk" : "");
+  return `<span class="chip ${cls}">${esc(s)}</span>`;
+}
+
+function fillSelect(sel, values){
+  const cur = sel.value;
+  [...values].sort().forEach(v => {
+    const o = document.createElement("option"); o.value = v; o.textContent = v; sel.appendChild(o);
+  });
+  sel.value = cur;
+}
+
+function applyFilters(){
+  const t = $("#fTissue").value, s = $("#fSource").value, c = $("#fCulture").value,
+        m = $("#fModality").value, st = $("#fState").value,
+        q = $("#fQ").value.trim().toLowerCase();
+  VIEW = ALL.filter(d =>
+    (!t  || d.tissue === t) &&
+    (!s  || d.stem_cell_source === s) &&
+    (!c  || d.culture_type === c) &&
+    (!m  || d.modality === m) &&
+    (!st || d.state === st) &&
+    (!q  || [d.id, d.varied_conditions_or_ml_label, d.accession, d.paper, d.scale]
+              .some(v => String(v||"").toLowerCase().includes(q)))
+  );
+  const dir = SORT.dir, k = SORT.k;
+  VIEW.sort((a,b) => String(a[k]??"").localeCompare(String(b[k]??""), "ko") * dir);
+  render();
+}
+
+function render(){
+  $("#shown").textContent = `${VIEW.length} / ${ALL.length} 개 표시`;
+  $("#tbl tbody").innerHTML = VIEW.map(d => `
+    <tr data-id="${esc(d.id)}" class="${d.id===SEL?"sel":""} s-${d.state}">
+      <td class="id"><span class="dot" title="${STATE_KO[d.state]}"></span>${esc(d.id)}</td>
+      <td>${esc(d.tissue)}</td>
+      <td>${esc(d.stem_cell_source)}</td>
+      <td class="clip" style="max-width:150px">${esc(d.culture_type)}</td>
+      <td>${esc(d.species)}</td>
+      <td>${modalityChip(d.modality)}</td>
+      <td class="clip">${esc(d.varied_conditions_or_ml_label)}</td>
+      <td>${esc(d.track)}</td>
+    </tr>`).join("");
+  $("#tbl tbody").querySelectorAll("tr").forEach(tr =>
+    tr.onclick = () => showDetail(tr.dataset.id));
+}
+
+function tbl(rows, cols){
+  if(!rows.length) return `<p class="empty">없음</p>`;
+  return `<table><thead><tr>${cols.map(c=>`<th>${esc(c[1])}</th>`).join("")}</tr></thead>
+    <tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td>${esc(r[c[0]])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+async function showDetail(id){
+  SEL = id; render();
+  const el = $("#detail");
+  el.innerHTML = `<p class="empty">불러오는 중…</p>`;
+  let d;
+  try { d = await api(`/api/dataset/${encodeURIComponent(id)}`); }
+  catch(e){ el.innerHTML = `<p class="empty">불러오지 못했다: ${esc(id)}</p>`; return; }
+
+  const url = d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.accession)}</a>`
+                    : esc(d.accession);
+  el.innerHTML = `
+    <h2><span class="dot"></span>${esc(d.id)} — ${esc(d.tissue)}</h2>
+    <p class="note">${STATE_KO[d.state] || ""} · 우선순위 ${esc(d.priority)} · 트랙 ${esc(d.track)}</p>
+    <dl>
+      <dt>출처</dt><dd>${esc(d.stem_cell_source)}</dd>
+      <dt>배양</dt><dd>${esc(d.culture_type)}</dd>
+      <dt>종</dt><dd>${esc(d.species)}</dd>
+      <dt>모달리티</dt><dd>${modalityChip(d.modality)}</dd>
+      <dt>규모</dt><dd>${esc(d.scale)}</dd>
+      <dt>조건/라벨</dt><dd>${esc(d.varied_conditions_or_ml_label)}</dd>
+      <dt>accession</dt><dd>${url}</dd>
+      <dt>접근</dt><dd>${esc(d.access)}</dd>
+      <dt>검증</dt><dd>${esc(d.verified)}</dd>
+      <dt>논문</dt><dd>${esc(d.paper)}</dd>
+    </dl>
+    <h3>조건 (${d.conditions.length})</h3>
+    ${tbl(d.conditions.slice(0,60), [["sample_id","샘플"],["group","군"],["medium","배지"],
+         ["day","일"],["format","형식"],["is_control","대조"]])}
+    <h3>배지 조성 (${d.media.length})</h3>
+    ${tbl(d.media, [["medium","배지"],["component","성분"],["concentration","농도"]])}
+    <h3>이 조직의 세포 유형 (${d.celltypes.length})</h3>
+    ${tbl(d.celltypes, [["celltype","유형"],["class","class"],["markers","마커"],["status","상태"]])}`;
+}
+
+async function loadCatalog(){
+  const r = await api("/api/datasets");
+  ALL = r.datasets;
+  $("#cNall").textContent = r.n;
+  $("#cNdl").textContent = r.n_downloaded;
+  $("#cNcur").textContent = r.n_curated;
+  $("#cNlab").textContent = r.n_labelled;
+  fillSelect($("#fTissue"),   new Set(ALL.map(d=>d.tissue).filter(Boolean)));
+  fillSelect($("#fSource"),   new Set(ALL.map(d=>d.stem_cell_source).filter(Boolean)));
+  fillSelect($("#fCulture"),  new Set(ALL.map(d=>d.culture_type).filter(Boolean)));
+  fillSelect($("#fModality"), new Set(ALL.map(d=>d.modality).filter(Boolean)));
+  applyFilters();
+}
+
+function fmt(x, n=4){ return (x===null||x===undefined) ? "–" : Number(x).toFixed(n); }
+
+async function loadStatus(){
+  let s;
+  try { s = await api("/api/status"); } catch(e){ s = {t00:null, per_target:[]}; }
+  const t = s.t00;
+  const tiles = [
+    ["조건", t ? t.n_condition : "–", t ? `평가 ${t.n_eval_condition}` : ""],
+    ["독립 연구", t ? t.n_study : "–", t && t.min_data_rule ? (t.min_data_rule.met ? "최소치 충족" : "최소치 미달") : ""],
+    ["특징", t ? t.n_pathway_total : "–", "경로+형식+시간"],
+    ["T00 기준선", t ? fmt(t.T00_mae) : "–", t ? `MAE · ${t.chosen_baseline||""}` : ""],
+    ["성공선", t ? fmt(t.success_threshold_mae) : "–", "−15%"],
+    ["구분 불가 쌍", t && t.degeneracy ? t.degeneracy.n_degenerate_pair : "–", "0이면 축퇴 없음"],
+  ];
+  $("#tiles").innerHTML = tiles.map(([k,v,sub]) =>
+    `<div class="tile"><div class="k">${esc(k)}</div>
+     <div class="v">${esc(v)} <small>${esc(sub)}</small></div></div>`).join("");
+
+  if(!t){
+    $("#statusBody").innerHTML = `<p class="note">T00 결과 파일이 아직 없다.
+      <code>python3 research/improve/T00_baseline/run.py</code> 를 돌리면 채워진다.</p>`;
+    return;
+  }
+
+  const b = t.baselines || {};
+  const vals = Object.entries(b).map(([k,v]) => [k, v.mae]).filter(x => x[1]!=null);
+  const max = Math.max(...vals.map(x=>x[1]), t.T00_mae);
+  const colors = {B0_control:"#c47d26", B1_mean:"#12264d", B2_deconvolution_ref:"#c0392b"};
+  const bars = vals.map(([k,v]) => `
+    <div class="barrow"><span class="lab">${esc(k)}</span>
+      <span class="track"><span class="fill" style="width:${(v/max*100).toFixed(1)}%;
+        background:${colors[k]||"#1b5fa8"}"></span></span>
+      <span class="val">${fmt(v)}</span></div>`).join("");
+
+  const per = (s.per_target||[]).map(p => `
+    <tr><td>${esc(p.target)}</td><td>${esc(p.study)}</td>
+    <td>${esc(p.n_eval_condition ?? p.n_condition)}</td>
+    <td><b>${fmt(p.T00_mae)}</b></td><td>${fmt(p.success_threshold_mae)}</td></tr>`).join("");
+
+  $("#statusBody").innerHTML = `
+    <h2>기준선 비교 (주 타겟 <code>${esc(t.target)}</code>, MAE — 짧을수록 정확)</h2>
+    ${bars}
+    <p class="note">${esc(t.success_rule || "")}</p>
+
+    <h2>타겟별 T00</h2>
+    <table style="max-width:700px"><thead><tr><th>타겟</th><th>범위</th><th>평가 조건</th>
+      <th>T00 (MAE)</th><th>성공선</th></tr></thead>
+      <tbody><tr><td>${esc(t.target)}</td><td>${esc(t.study)}</td>
+        <td>${esc(t.n_eval_condition)}</td><td><b>${fmt(t.T00_mae)}</b></td>
+        <td>${fmt(t.success_threshold_mae)}</td></tr>${per}</tbody></table>
+    <p class="note">composition 은 조직 하나 안에서만 뜻이 있다. 조직을 섞으면 Y 가 희소해져
+      기준선 상관이 0 근처로 떨어진다.</p>
+
+    <h2>특징 (${t.n_pathway_total})</h2>
+    <p>${(t.varied_pathways||[]).map(p=>`<span class="chip">${esc(p)}</span>`).join(" ")}</p>
+
+    <h2>달성 가능한 하한</h2>
+    <p>MAE <b>${fmt(t.noise_ceiling ? t.noise_ceiling.mae : null)}</b> —
+      특징 벡터가 같은 조건끼리는 같은 값을 낼 수밖에 없으므로 여기가 바닥이다.
+      T00 와의 차이 <b>${fmt(t.room_for_model)}</b> 가 모델이 실제로 쓸 수 있는 공간이다.</p>`;
+}
+
+// 탭
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav.tabs button").forEach(x => x.classList.toggle("on", x===b));
+  document.querySelectorAll(".wrap").forEach(w =>
+    w.classList.toggle("on", w.id === "tab-" + b.dataset.tab));
+});
+
+// 필터 · 정렬
+["fTissue","fSource","fCulture","fModality","fState"].forEach(id => $("#"+id).onchange = applyFilters);
+$("#fQ").oninput = applyFilters;
+$("#fReset").onclick = () => {
+  ["fTissue","fSource","fCulture","fModality","fState"].forEach(id => $("#"+id).value = "");
+  $("#fQ").value = ""; applyFilters();
+};
+document.querySelectorAll("#tbl thead th").forEach(th => th.onclick = () => {
+  const k = th.dataset.k;
+  SORT = {k, dir: SORT.k === k ? -SORT.dir : 1};
+  applyFilters();
+});
+
+loadCatalog().catch(e => {
+  $("#tbl tbody").innerHTML = `<tr><td colspan="8">카탈로그를 불러오지 못했다: ${esc(e.message)}</td></tr>`;
+});
+loadStatus();
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+tissue,celltype,markers,class,lineage,status,note
+stomach,immature,SOX9 SOX2 AQP5 LGR5,stem_progenitor,stem,used,오가노이드의 미분화 세포
+stomach,proliferating,MKI67 TOP2A STMN1,proliferating,cycling,used,
+stomach,mucous_neck,TFF2 MUC6,transitional,secretory,used,협부 줄기세포에서 chief 로 가는 중간 단계
+stomach,pit,TFF1 MUC5AC GKN1 GKN2,differentiated,secretory,used,소와세포
+stomach,chief,PGC LIPF CBLIF GIF,differentiated,zymogenic,used,주세포
+stomach,parietal,ATP4A ATP4B,differentiated,functional,used,벽세포 (위산)
+stomach,enteroendocrine,CHGA CHGB,differentiated,endocrine,used,
+stomach,tuft,POU2F3 TRPM5,differentiated,chemosensory,used,
+intestine,stem,LGR5 OLFM4 ASCL2,stem_progenitor,stem,planned,데이터 추가 전 미검증
+intestine,proliferating,MKI67 TOP2A,proliferating,cycling,planned,
+intestine,paneth,LYZ DEFA5 DEFA6,differentiated,secretory,planned,
+intestine,goblet,MUC2 TFF3 SPDEF,differentiated,secretory,planned,
+intestine,enterocyte,FABP1 APOA4 ALPI,differentiated,absorptive,planned,
+intestine,enteroendocrine,CHGA NEUROG3,differentiated,endocrine,planned,
+intestine,tuft,POU2F3 TRPM5,differentiated,chemosensory,planned,
+lung,basal,KRT5 TP63 KRT14,stem_progenitor,stem,planned,기도 기저세포
+lung,bud_tip_progenitor,SOX9 ETV5 ID2,stem_progenitor,stem,used,태아 폐 원위부 끝눈 전구세포. Frum 2023 이 SOX9 를 BTP 표지로 명시. 기도 basal(KRT5/TP63)과 다른 세포다
+lung,proliferating,MKI67 TOP2A,proliferating,cycling,planned,
+lung,at2,SFTPC SFTPB LAMP3,differentiated,secretory,planned,폐포 2형 — 폐포 줄기세포 역할도 함
+lung,at1,AGER PDPN HOPX,differentiated,gas_exchange,planned,폐포 1형
+lung,club,SCGB1A1 SCGB3A2,differentiated,secretory,planned,
+lung,ciliated,FOXJ1 TPPP3,differentiated,motile,planned,
+lung,goblet,MUC5AC MUC5B,differentiated,secretory,planned,
+heart,progenitor,ISL1 NKX2-5 MEF2C,stem_progenitor,stem,planned,심장 전구세포
+heart,proliferating,MKI67 TOP2A,proliferating,cycling,planned,
+heart,cardiomyocyte,TNNT2 MYH6 MYH7 ACTN2,differentiated,contractile,planned,
+heart,endothelial,PECAM1 CDH5,differentiated,vascular,planned,
+heart,fibroblast,COL1A1 DCN POSTN,differentiated,stromal,planned,
+heart,epicardial,WT1 TBX18 UPK3B,differentiated,stromal,planned,
+liver,progenitor,SOX9 KRT19 LGR5,stem_progenitor,stem,planned,담관/전구세포 표지와 겹침
+liver,proliferating,MKI67 TOP2A,proliferating,cycling,planned,
+liver,hepatocyte,ALB APOA1 TTR HNF4A,differentiated,metabolic,planned,
+liver,cholangiocyte,KRT7 KRT19 SOX9,differentiated,ductal,planned,

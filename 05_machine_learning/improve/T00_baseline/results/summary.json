@@ -1,0 +1,82 @@
+{
+  "track": "F",
+  "trial": "T00",
+  "date": "2026-11-30",
+  "target": "class",
+  "study": "all",
+  "task": "조건 경로 벡터 -> 세포 유형 비율",
+  "n_condition": 54,
+  "n_eval_condition": 49,
+  "n_study": 4,
+  "n_celltype": 4,
+  "n_pathway_total": 23,
+  "n_pathway_varied": 23,
+  "varied_pathways": [
+    "d_ampk",
+    "d_bmp",
+    "d_camp",
+    "d_egf",
+    "d_esrrg",
+    "d_fgf",
+    "d_gastrin",
+    "d_gc",
+    "d_mapk",
+    "d_neurod",
+    "d_ra",
+    "d_rock",
+    "d_rspo",
+    "d_tgfb",
+    "d_wnt",
+    "d_xbp1",
+    "f_logday",
+    "f_fmt_organoid",
+    "f_fmt_monolayer",
+    "f_fmt_embryoid_body",
+    "f_fmt_engineered_tissue",
+    "f_fmt_air_liquid_interface",
+    "f_smoke"
+  ],
+  "n_missing_pathway_condition": 0,
+  "baselines": {
+    "B0_control": {
+      "mae": 0.3311,
+      "r": -0.059,
+      "top_err": 0.6192,
+      "n_condition": 49
+    },
+    "B1_mean": {
+      "mae": 0.1442,
+      "r": 0.746,
+      "top_err": 0.2573,
+      "n_condition": 49
+    },
+    "B2_deconvolution_ref": {
+      "mae": 0.1558,
+      "r": 0.564,
+      "n_condition": 6,
+      "note": "참고용 — analysis/decon 결과"
+    }
+  },
+  "chosen_baseline": "B1_mean",
+  "T00_mae": 0.1442,
+  "success_rule": "새 방법은 T00 대비 MAE 15% 이상 감소 + 평가 조건 과반에서 T00 이상 + 순열 p<0.05",
+  "success_threshold_mae": 0.1226,
+  "degeneracy": {
+    "n_condition": 54,
+    "n_unique_feature": 54,
+    "n_degenerate_pair": 0
+  },
+  "noise_ceiling": {
+    "mae": 0.0,
+    "r": 1.0,
+    "top_err": 0.0,
+    "n_condition": 49
+  },
+  "room_for_model": 0.1442,
+  "min_data_rule": {
+    "n_condition": 30,
+    "n_study": 4,
+    "met": true
+  },
+  "verdict": "자료 충족 — F3 모델 Trial 시작 가능"
+}

@@ -1,0 +1,37 @@
+component,pathway,effect,note
+EGF,egf,1,상피성장인자
+Amphiregulin,egf,1,EGFR 리간드
+Neuregulin-1,egf,1,ERBB3/4 리간드
+PD0325901,mapk,-1,MEK 억제제
+Noggin,bmp,-1,BMP 길항제
+LDN-193189,bmp,-1,BMP I형 수용체 억제제
+BMP4,bmp,1,
+BMP2,bmp,1,
+Rspondin1,rspo,1,LGR5/RNF43 경유 Wnt 증폭
+CHIR-99021,wnt,1,GSK3 억제 (Wnt 하류 직접 활성)
+Wnt3a,wnt,1,
+IWP2,wnt,-1,PORCN 억제 (Wnt 분비 차단)
+DKK,wnt,-1,Wnt 수용체 길항
+C59,wnt,-1,PORCN 억제
+SB431542,tgfb,-1,TGF-beta I형 수용체 억제제
+A-83-01,tgfb,-1,TGF-beta I형 수용체 억제제
+TGF-beta,tgfb,1,
+Activin A,tgfb,1,
+FGF2,fgf,1,
+FGF7,fgf,1,
+FGF10,fgf,1,
+Gastrin,gastrin,1,CCK2R 경유
+Y-27632,rock,-1,ROCK 억제제
+Isx-9,neurod,1,신경/내분비 분화 유도 (NEUROD1 계열)
+Metformin,ampk,1,AMPK 활성
+DY131,esrrg,1,ESRRG 작용제
+IXA4,xbp1,1,IRE1/XBP1 작용제
+Oncostatin M,osm,1,
+Dexamethasone,gc,1,
+Hydrocortisone,gc,1,
+Retinoic acid,ra,1,
+DAPT,notch,-1,감마세크레테이즈 억제제
+SAG,hh,1,Smoothened 작용제
+8-Br-cAMP,camp,1,cAMP 유사체
+IBMX,camp,1,포스포디에스터레이즈 억제 → cAMP 상승
+FGF7,fgf,1,KGF

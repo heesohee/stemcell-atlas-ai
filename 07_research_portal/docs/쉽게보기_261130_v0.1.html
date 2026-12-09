@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>줄기세포 ML 쉽게보기</title>
+<style>
+  @page { size: A4 portrait; margin: 12mm 11mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 8.5pt; line-height: 1.46; color: #1a1a1a; -webkit-print-color-adjust: exact;
+  }
+  .head { display: flex; align-items: baseline; border-bottom: 2.2px solid #1f3864;
+          padding-bottom: 4px; margin-bottom: 7px; }
+  .head h1 { font-size: 16pt; margin: 0; color: #12264d; letter-spacing: -0.4px; }
+  .head .meta { margin-left: auto; font-size: 7.4pt; color: #667; }
+  .cols { column-count: 2; column-gap: 7mm; column-fill: balance; }
+  section { break-inside: avoid; margin-bottom: 9px; }
+  h2 { font-size: 9.6pt; color: #1b5fa8; margin: 0 0 3px; display: flex; align-items: center; gap: 4px; }
+  h2 .n { flex: none; width: 13.5px; height: 13.5px; border-radius: 50%; background: #1b5fa8; color: #fff;
+          font-size: 7pt; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+  p { margin: 0 0 3px; }
+  ul { margin: 0 0 3px; padding-left: 12px; }
+  li { margin-bottom: 1.5px; }
+  b, strong { color: #0d2b52; }
+  .hl  { background: #eef4fb; border-left: 2.5px solid #1b5fa8; padding: 4px 6px; margin: 3px 0; }
+  .warn{ background: #fdf3e7; border-left: 2.5px solid #c47d26; padding: 4px 6px; margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 4px 0; font-size: 7.7pt; }
+  th { background: #1f3864; color: #fff; text-align: left; padding: 2.5px 4px; font-weight: 600; }
+  td { padding: 2.5px 4px; border-bottom: 1px solid #dde3ea; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  .num { text-align: right; white-space: nowrap; }
+  .ok { color: #1d7a3e; font-weight: 700; }
+  .bad { color: #c0392b; font-weight: 700; }
+  .dim { color: #667; }
+  /* 막대 그림 */
+  .bars { margin: 4px 0 2px; }
+  .bar { display: flex; align-items: center; gap: 5px; margin-bottom: 2.5px; }
+  .bar .lab { width: 88px; flex: none; font-size: 7.4pt; }
+  .bar .track { flex: 1; height: 12px; background: #eef1f5; position: relative; display: block; overflow: hidden; }
+  .bar .fill { display: block; height: 100%; }
+  .bar .val { width: 34px; flex: none; text-align: right; font-size: 7.4pt; font-weight: 700; }
+  .foot { border-top: 1px solid #c9d2dd; margin-top: 7px; padding-top: 4px;
+          display: flex; font-size: 7pt; color: #778; }
+  .foot .r { margin-left: auto; }
+  dl { margin: 0; display: grid; grid-template-columns: 54px 1fr; gap: 2.5px 6px; }
+  dt { color: #1b5fa8; font-weight: 700; }
+  dd { margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <h1>줄기세포 오가노이드 ML, 처음 보는 분을 위한 설명</h1>
+  <div class="meta">내부용 · 2026-11-30 기준</div>
+</div>
+
+<div class="cols">
+
+<section>
+  <h2><span class="n">1</span>무엇을 만드나</h2>
+  <p>오가노이드(줄기세포로 키운 작은 장기)를 만들 때 <b>배지에 넣는 성장인자를 바꾸면 어떤 세포가 얼마나 생기는지</b>
+  미리 맞히는 모델입니다. 지금은 몇 주를 키워 봐야 실패를 알 수 있어서, 미리 알면 세포주 선별과 공정 관리에 바로 쓸 수 있습니다.</p>
+</section>
+
+<section>
+  <h2><span class="n">2</span>어떤 자료로</h2>
+  <ul>
+    <li>공개 데이터 <b>108개</b>를 모아 카탈로그로 정리했습니다(14개 조직). accession 번호는 전부 직접 조회해 확인했습니다.</li>
+    <li>중점 조직은 <b>폐 21 · 간 16 · 심장 18 · 골격근 10 · 뼈/연골 6</b>개입니다.</li>
+    <li>지금까지 실제로 내려받아 분석한 것은 <b>3개 행렬 37개 샘플</b>(간·위 오가노이드)입니다. 파이프라인을 먼저 검증하는 단계입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="n">3</span>핵심 아이디어: 배지를 숫자로 바꾸기</h2>
+  <p>연구마다 배지 이름이 제각각입니다(ENR, CK+DCI, NRC…). 그대로는 비교가 안 되어 두 가지로 바꿔 적었습니다.</p>
+  <ul>
+    <li><b>경로 수준으로</b> — 간의 'Wnt3a 제거'와 심장의 'CHIR 투여'가 같은 <b>Wnt 축</b>에 오도록. 조직이 달라도 비교됩니다.</li>
+    <li><b>대조군 대비 변화로</b> — 배지 전체 조성은 논문을 봐야 알지만, "무엇을 바꿨나"는 설명만으로 정해집니다.</li>
+  </ul>
+  <p>부호는 분자가 아니라 <b>경로 활성</b> 기준입니다. 억제제(Noggin)를 <u>빼면</u> 그 경로는 올라가므로 +1입니다.</p>
+</section>
+
+<section>
+  <h2><span class="n">4</span>그 숫자가 맞다는 증거</h2>
+  <p>손으로 매긴 값이 실제 데이터와 맞는지 두 가지로 확인했습니다.</p>
+  <table>
+    <tr><th>확인 방법</th><th class="num">결과</th></tr>
+    <tr><td>BMP 활성값과 발현 주축의 상관</td><td class="num ok">r = −0.83</td></tr>
+    <tr><td>Wnt 활성값과 발현 주축의 상관</td><td class="num ok">r = −0.77</td></tr>
+    <tr><td>0 / +1 / +2 로 매긴 <b>순서</b>가 데이터에서도 순서대로</td><td class="num ok">+0.22 → −0.14 → −0.30</td></tr>
+  </table>
+  <p class="dim">"억제제를 뺀 것(+1)"이 "억제제를 빼고 리간드까지 넣은 것(+2)"보다 약하게 나와야 하는데, 실제로 그렇게 나왔습니다.</p>
+</section>
+
+<section>
+  <h2><span class="n">5</span>유전자 수준 검증: 통과</h2>
+  <p>교과서에 나오는 표적 유전자가 기대한 방향으로 움직이는지 봤습니다. 파이프라인이 맞게 돌았다는 확인입니다.</p>
+  <table>
+    <tr><th>경로</th><th>표적 유전자</th><th class="num">일치</th></tr>
+    <tr><td>Wnt 제거</td><td>AXIN2 NOTUM NKD1 LGR5 SP5 TBX3 ↓</td><td class="num ok">17/17</td></tr>
+    <tr><td>BMP 증가</td><td>ID1 ID2 ID3 SMAD6 SMAD7 ↑</td><td class="num ok">23/23</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="n">6</span>데이터가 사람을 고친 사례 둘</h2>
+  <div class="warn">
+    <p style="margin-bottom:3px"><b>① 제가 틀리게 적은 조건</b> — NRC 배지에 CHIR(Wnt 활성제)이 들어가니 'Wnt +1'로 적었는데,
+    표적 유전자는 반대로 <b>감소</b>했습니다. 기본 배지에 이미 Wnt가 있어 오히려 낮추는 것으로 보입니다.
+    해당 6개 행을 <b>미확인</b>으로 되돌렸습니다. 결과를 보고 값을 채우면 순환이 되므로 논문 확인 전까지 비워 둡니다.</p>
+    <p style="margin:0"><b>② 제가 틀리게 내린 결론</b> — "R-spondin 제거는 영향이 작다"고 했으나(주축 상관 +0.13),
+    표적을 직접 보니 Wnt 출력은 <b>똑같이 무너졌습니다</b>. 주축 상관을 경로 교란의 척도로 쓰면 안 됩니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">7</span>안 된 것: bulk로 세포 구성 알아내기</h2>
+  <p>원래 계획은 "값싼 전체 조직 측정(bulk)으로 세포 구성을 추정하고, 비싼 단일세포 측정(scRNA)으로 검증"이었습니다.
+  같은 연구에 둘 다 있는 드문 데이터로 시험했더니 <b>실패</b>했습니다.</p>
+  <div class="bars">
+    <div class="bar"><span class="lab">그냥 "대조군과<br>같다"고 찍기</span><span class="track"><span class="fill" style="width:41%;background:#1d7a3e"></span></span><span class="val ok">0.064</span></div>
+    <div class="bar"><span class="lab">bulk 추정</span><span class="track"><span class="fill" style="width:100%;background:#c0392b"></span></span><span class="val bad">0.156</span></div>
+  </div>
+  <p>막대는 평균 오차(짧을수록 정확). <b>추정 오차가 재려는 변화량(평균 0.064)보다 2.4배 큽니다.</b>
+  6개 조건 중 추정이 "그냥 찍기"를 이긴 건 <b>1개</b>뿐이었습니다.</p>
+  <p class="dim">원인: 참조로 쓴 세포 유형들의 발현 모습이 서로 너무 닮았습니다(상관 0.87~0.97, 가장 닮은 쌍 0.99).
+  이러면 어떤 알고리즘을 써도 섞인 비율을 되돌릴 수 없습니다. 방법이 아니라 <b>참조 품질</b>이 병목입니다.</p>
+</section>
+
+<section>
+  <h2><span class="n">8</span>그래서 계획을 바꿨습니다</h2>
+  <div class="hl">
+    <p style="margin:0">bulk가 잘하는 것은 <b>조건별 반응 시그니처</b>(5번에서 검증됨)이고, 세포 구성은 못 맞힙니다.
+    → <b>세포 구성 라벨은 scRNA가 있는 데이터셋에서 직접</b> 가져오고, bulk는 시그니처 쪽에 씁니다.
+    카탈로그 108개 중 scRNA가 있는 데이터가 충분합니다.</p>
+  </div>
+  <p>참조를 제대로 만드는 길(군집화 기반 주석)도 남아 있습니다. 그쪽을 먼저 할지는 선택입니다.</p>
+</section>
+
+<section>
+  <h2><span class="n">9</span>지금 믿을 수 있는 것 / 없는 것</h2>
+  <table>
+    <tr><th>항목</th><th>상태</th></tr>
+    <tr><td>카탈로그 108개 accession</td><td class="ok">직접 조회해 확인</td></tr>
+    <tr><td>경로 인코딩 · DEG 파이프라인</td><td class="ok">표적 유전자로 검증됨</td></tr>
+    <tr><td>위 오가노이드(STO-01)의 p값</td><td class="bad">못 믿음 — 반복이 기술 반복에 가까워 유전자의 23~48%가 유의하게 나옴. 효과 크기로만 판단</td></tr>
+    <tr><td>bulk 세포 구성 추정</td><td class="bad">쓸 수 없음 (7번)</td></tr>
+    <tr><td>모델 성능</td><td class="dim">아직 없음 — 데이터·검증 단계</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="n">10</span>용어 풀이</h2>
+  <dl>
+    <dt>오가노이드</dt><dd>줄기세포로 키운 작은 장기 모형.</dd>
+    <dt>성장인자</dt><dd>세포에게 "자라라 / 특정 세포가 되라"고 시키는 단백질. Wnt·R-spondin·Noggin·EGF 등.</dd>
+    <dt>신호 경로</dt><dd>그 지시가 전달되는 통로. 분자가 달라도 같은 경로면 결과가 비슷합니다.</dd>
+    <dt>bulk</dt><dd>조직을 통째로 갈아 재는 방식. 싸지만 세포별 구분이 안 됩니다.</dd>
+    <dt>scRNA</dt><dd>세포 하나하나를 따로 재는 방식. 비싸지만 구성을 직접 셉니다.</dd>
+    <dt>DEG</dt><dd>조건을 바꿨을 때 발현이 달라진 유전자 찾기.</dd>
+    <dt>디컨볼루션</dt><dd>bulk 값에서 세포 구성 비율을 거꾸로 알아내려는 계산.</dd>
+    <dt>MAE</dt><dd>평균 오차. 작을수록 정확합니다.</dd>
+  </dl>
+</section>
+
+</div>
+
+<div class="foot">
+  <span>자세한 숫자와 단계별 결과: research/README.md · dataset/eda · analysis/deg · analysis/decon</span>
+  <span class="r">내부용</span>
+</div>
+
+</body>
+</html>

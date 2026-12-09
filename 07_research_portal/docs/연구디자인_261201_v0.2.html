@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<title>줄기세포 오가노이드 ML 연구 디자인</title>
+<style>
+  :root { color-scheme: light only; }
+  html, body { background: #ffffff; }
+  @page { size: A4 portrait; margin: 9mm 9.5mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    font-size: 8pt; line-height: 1.38; color: #1a1a1a; -webkit-print-color-adjust: exact;
+  }
+  .head { display: flex; align-items: baseline; border-bottom: 2.2px solid #1f3864;
+          padding-bottom: 3.5px; margin-bottom: 5px; }
+  .head h1 { font-size: 14.5pt; margin: 0; color: #12264d; letter-spacing: -0.4px; }
+  .head .sub { margin-left: 7px; font-size: 7.8pt; color: #5a6b85; }
+  .head .meta { margin-left: auto; font-size: 7pt; color: #667; text-align: right; }
+
+  .q { background: #12264d; color: #fff; padding: 6px 9px; margin-bottom: 6px; }
+  .q .lab { font-size: 6.6pt; letter-spacing: 1.2px; color: #9fb6d8; display: block; margin-bottom: 1px; }
+  .q p { margin: 0; font-size: 10.2pt; font-weight: 700; letter-spacing: -0.3px; line-height: 1.3; }
+  .q .op { margin-top: 4px; font-size: 7.5pt; color: #c8d6ea; font-weight: 400; line-height: 1.35;
+           border-top: 1px solid #2f4a7a; padding-top: 3px; }
+  .q .op b { color: #fff; }
+
+  .cols { column-count: 2; column-gap: 6mm; column-fill: balance; }
+  section { break-inside: avoid; margin-bottom: 6.5px; }
+  h2 { font-size: 9pt; color: #1b5fa8; margin: 0 0 2.5px; display: flex; align-items: center; gap: 4px; }
+  h2 .n { flex: none; width: 12.5px; height: 12.5px; border-radius: 50%; background: #1b5fa8; color: #fff;
+          font-size: 6.6pt; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+  h2.money .n { background: #0f6b4f; }
+  h2.money { color: #0f6b4f; }
+  p { margin: 0 0 2.5px; }
+  ul { margin: 0 0 2.5px; padding-left: 11px; }
+  li { margin-bottom: 1.2px; }
+  b, strong { color: #0d2b52; }
+  .hl  { background: #eef4fb; border-left: 2.5px solid #1b5fa8; padding: 4px 6px; margin: 3px 0; }
+  .warn{ background: #fdf3e7; border-left: 2.5px solid #c47d26; padding: 4px 6px; margin: 3px 0; }
+  .money{ background: #eaf5ef; border-left: 2.5px solid #0f6b4f; padding: 4px 6px; margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 3px 0; font-size: 7.4pt; }
+  th { background: #1f3864; color: #fff; text-align: left; padding: 2.2px 4px; font-weight: 600; }
+  table.g th { background: #0f6b4f; }
+  td { padding: 2.2px 4px; border-bottom: 1px solid #dde3ea; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  .num { text-align: right; white-space: nowrap; }
+  .ok { color: #1d7a3e; font-weight: 700; }
+  .bad { color: #c0392b; font-weight: 700; }
+  .dim { color: #667; }
+  .note { font-size: 7pt; color: #667; margin-top: 1.5px; }
+
+  .flow { margin: 3px 0 2px; }
+  .frow { display: flex; align-items: stretch; gap: 3px; margin-bottom: 3px; }
+  .box { flex: 1; border: 1px solid #b9c7da; background: #f7f9fc; padding: 3px 4px; font-size: 7pt; line-height: 1.28; }
+  .box .t { display: block; font-weight: 700; color: #12264d; font-size: 7.2pt; }
+  .box.x { background: #eef4fb; border-color: #1b5fa8; }
+  .box.y { background: #eaf5ee; border-color: #1d7a3e; }
+  .arrow { flex: none; width: 12px; display: flex; align-items: center; justify-content: center;
+           color: #1b5fa8; font-weight: 700; font-size: 9pt; }
+
+  .scale { margin: 3px 0 1px; }
+  .srow { display: flex; align-items: center; gap: 5px; margin-bottom: 2.2px; }
+  .srow .lab { width: 88px; flex: none; font-size: 7pt; }
+  .srow .track { flex: 1; height: 10px; background: #eef1f5; position: relative; display: block; overflow: hidden; }
+  .srow .fill { display: block; height: 100%; }
+  .srow .val { width: 31px; flex: none; text-align: right; font-size: 7pt; font-weight: 700; }
+
+  .foot { border-top: 1px solid #c9d2dd; margin-top: 5px; padding-top: 3.5px;
+          display: flex; font-size: 6.8pt; color: #778; }
+  .foot .r { margin-left: auto; }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <h1>줄기세포 오가노이드 ML</h1>
+  <span class="sub">연구 디자인 한 장 요약</span>
+  <div class="meta">내부용 · 2026-12-01 · v0.2<br>트랙 F · 기준선 확정 · T01 착수 전</div>
+</div>
+
+<div class="q">
+  <span class="lab">RESEARCH QUESTION</span>
+  <p>오가노이드의 세포 구성은 <u>어떤 분자를 넣었는가</u>가 아니라 <u>어떤 경로를 얼마나 움직였는가</u>로 결정되는가?</p>
+  <div class="op"><b>조작적 정의</b> — 경로 좌표에서 학습한 모델이, 학습에서 <b>한 번도 본 적 없는 분자</b>로 같은 경로를
+  움직인 조건의 세포 구성을 맞히는가 (leave-one-molecule-out). &nbsp;·&nbsp;
+  <b>참이면</b> 배지는 분자 목록이 아니라 좌표가 된다. <b>거짓이면</b> 분자 고유 효과가 경로 설명을 이긴다 — 어느 쪽도 결론이다.</div>
+</div>
+
+<div class="cols">
+
+<section>
+  <h2><span class="n">1</span>입력 X — 대조군 대비 경로 변화</h2>
+  <p class="note" style="margin-bottom:3px">설계의 출발점: 배지 이름(ENR · CK+DCI · NRC · 3F…)도 세포 유형 이름(pit · AT2 · cardiomyocyte…)도
+  연구·조직마다 제각각이다. <b>입력과 출력 모두에 공통 언어</b>를 깔아야 조직을 가로질러 배울 수 있다 — 입력은 <b>경로</b>, 출력은 <b>분화 단계</b>.</p>
+  <p>배지 전체 조성은 논문을 봐야 알지만, <b>"무엇을 바꿨나"</b>는 그 연구의 대조군만 정하면 결정된다. 그래서 절대값이 아니라 <b>delta</b>로 적는다.</p>
+  <div class="flow">
+    <div class="frow">
+      <div class="box"><span class="t">media.csv</span>논문에서 받아적은 배지 성분표</div>
+      <div class="arrow">+</div>
+      <div class="box"><span class="t">pathway_map.csv</span>성분 → 경로 · 부호</div>
+    </div>
+    <div class="frow">
+      <div class="box x"><span class="t">= 경로 delta 16 + 일수 1 + 배양 형식 5 + 노출 1 &nbsp;→&nbsp; X (23 특징)</span>
+      d_wnt · d_bmp · d_rspo · d_egf · d_tgfb · d_fgf · d_ra · d_camp · d_gc … / f_logday · f_fmt_* · f_smoke</div>
+    </div>
+  </div>
+  <div class="hl">
+    <p style="margin:0"><b>손으로 적지 않고 유도한다.</b> 경로 상태 = 성분 효과의 합, delta = 조건 − 대조군.
+    사람이 값을 직접 쓰면 실수가 섞이고, 결과를 본 뒤 고치면 순환 논증이 된다.</p>
+  </div>
+  <p class="note">부호는 분자가 아니라 <b>경로 활성</b> 기준 — 억제제(Noggin)를 <u>빼면</u> 그 경로는 올라가므로 +1.</p>
+</section>
+
+<section>
+  <h2><span class="n">2</span>출력 Y — 조직을 가로지르는 축</h2>
+  <div class="flow">
+    <div class="frow">
+      <div class="box y"><span class="t">stem_progenitor</span>미분화·전구</div>
+      <div class="arrow">›</div>
+      <div class="box y"><span class="t">proliferating</span>분열 중</div>
+      <div class="arrow">›</div>
+      <div class="box y"><span class="t">transitional</span>중간</div>
+      <div class="arrow">›</div>
+      <div class="box y"><span class="t">differentiated</span>성숙</div>
+    </div>
+  </div>
+  <p>라벨은 <b>scRNA-seq에서 직접 센 비율</b>. 조직별 마커는 <code>catalog/celltype_map.csv</code>가 쥐고 있어 조직이 늘어도 코드는 그대로다.
+  주 타겟은 <b>class</b>(조직 공통), composition(세포 유형)은 <b>조직 하나 안에서만</b> 뜻이 있다 — 섞으면 Y가 희소해져 기준선 상관이 0 근처로 떨어진다(실측 r 0.013).</p>
+</section>
+
+<section>
+  <h2><span class="n">3</span>자료 — 조건이 표본 단위</h2>
+  <p>표본 1개 = <b>조건</b> = 연구 × 배지 × 형식 × 시점.</p>
+  <table>
+    <tr><th>연구</th><th>조직</th><th>바뀌는 것</th><th class="num">조건</th></tr>
+    <tr><td>STO-02</td><td>위</td><td>배지 7종 (사람·생쥐)</td><td class="num">10</td></tr>
+    <tr><td>LUN-17</td><td>폐</td><td>배지 × 시점</td><td class="num">6</td></tr>
+    <tr><td>LUN-06</td><td>폐</td><td>배양 형식 · 담배연기</td><td class="num">4</td></tr>
+    <tr><td>HRT-06</td><td>심장</td><td>형식 × 계통 × 시점</td><td class="num">35</td></tr>
+    <tr><td colspan="3"><b>합계</b> — 독립 연구 4 · 조직 3</td><td class="num"><b>54</b></td></tr>
+  </table>
+  <p class="note">배경 카탈로그는 공개 데이터 <b>108개</b>(14개 조직, accession 전수 조회 확인). 위 4개는 조성 라벨까지 확보한 것.</p>
+</section>
+
+<section>
+  <h2><span class="n">4</span>평가 — 먼저 못 박는다</h2>
+  <table>
+    <tr><td style="width:58px"><b>분할</b></td><td><b>leave-one-study-out</b> — 한 연구를 통째로 빼고 학습. 연구가 배치·프로토콜·종과 얽혀 있어 조건 단위로 나누면 샌다</td></tr>
+    <tr><td><b>RQ 검정</b></td><td><b>leave-one-molecule-out</b> — 한 분자를 쓴 조건을 전부 빼고 학습해, 그 분자를 처음 보는 상태로 예측</td></tr>
+    <tr><td><b>지표</b></td><td>조건별 <b>MAE</b> 평균 (보조: Pearson r, 최대 유형 오차)</td></tr>
+    <tr><td><b>기준선</b></td><td>T00 = 학습 없는 두 방법 중 나은 쪽 (B0 대조군 그대로 · B1 전체 평균)</td></tr>
+  </table>
+  <div class="scale">
+    <div class="srow"><span class="lab">달성 가능한 하한</span><span class="track"><span class="fill" style="width:0.5%;background:#1d7a3e"></span></span><span class="val ok">0.000</span></div>
+    <div class="srow"><span class="lab">성공선 (−15%)</span><span class="track"><span class="fill" style="width:85%;background:#c47d26"></span></span><span class="val" style="color:#c47d26">0.1057</span></div>
+    <div class="srow"><span class="lab">T00 기준선</span><span class="track"><span class="fill" style="width:100%;background:#1f3864"></span></span><span class="val">0.1244</span></div>
+  </div>
+  <p class="note">하한 0.000 = 특징 벡터가 같은 조건이 하나도 없다(54조건 → 서로 다른 벡터 54개). 기준선과 완전 예측 사이 <b>전부가 모델의 몫</b>이다.</p>
+  <div class="hl">
+    <p style="margin:0 0 2px"><b>성공 기준 (셋 다):</b> ① MAE가 T00보다 15% 이상 낮다 ② 평가 조건 <b>과반</b>에서 T00 이상
+    ③ 라벨 순열 1,000회에서 <b>p &lt; 0.05</b></p>
+    <p style="margin:0"><b>사전 등록</b> — 가설·지표·성공 기준을 <u>실행 전에</u> Trial README에 적고 결과를 본 뒤 바꾸지 않는다.
+    최소 자료 규칙(조건 30·연구 4)을 못 채우면 성능 수치를 결론으로 쓰지 않는다 <span class="ok">→ 54·4로 충족</span>.
+    외부 검증셋은 잠가 두고, 실패한 Trial도 남기며, 전부 <b>MLflow</b>에 기록한다.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="money"><span class="n">5</span>상업적 확장 사다리</h2>
+  <table class="g">
+    <tr><th></th><th>질문</th><th>제품 형태</th></tr>
+    <tr><td><b>L1</b></td><td>이 배지면 조성이 어떻게 되나</td><td>예측 API · 프로토콜 사전점검</td></tr>
+    <tr><td><b>L2</b></td><td><b>같은 결과를 더 싸게 내는 조합은?</b></td><td><b>배지 원가절감</b> — 재조합 단백질(R-spondin·Noggin 조건배지) → 소분자(CHIR·LDN) 치환</td></tr>
+    <tr><td><b>L3</b></td><td>목표 조성을 내는 배지는</td><td>역설계 · 프로토콜 추천</td></tr>
+    <tr><td><b>L4</b></td><td>이번 배치가 예상대로 갔나</td><td>공정 QC · 배치 일탈 탐지</td></tr>
+  </table>
+  <div class="money">
+    <p style="margin:0 0 2px"><b>L2가 수익 지점이고, 위 RQ가 참이어야만 성립한다.</b> R-spondin·Noggin은 조건배지를 직접 생산해야 하는 경우가 많아
+    비용과 배치 간 변동의 주원인이다. 소분자 치환은 업계가 이미 원하는 방향인데, <b>"정말 같은 결과가 나오는가"를 데이터로 보증하는 쪽이 없다.</b></p>
+    <p style="margin:0"><b>방어 가능한 자산은 모델이 아니라 코퍼스다.</b> 경로 좌표로 정렬된 <code>조건↔조성</code> 데이터는 논문 한 편에서 안 나온다 —
+    Methods·Table S1·Figure에서 배지 성분을 하나씩 받아적어야 만들어진다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">6</span>RQ를 지금 돌릴 수 있나 — 치환 쌍 점검</h2>
+  <table>
+    <tr><th>경로 · 치환 쌍</th><th>상태</th></tr>
+    <tr><td>TGFβ <b>SB431542 ↔ A-83-01</b></td><td class="ok">지금 가능 — 둘 다 위(STO) 안에서 쓰여 조직 교란 없음. 첫 시험</td></tr>
+    <tr><td>FGF <b>FGF10 ↔ FGF7</b></td><td class="dim">부분 — 위 vs 폐, 조직과 얽힘</td></tr>
+    <tr><td>Wnt <b>CHIR ↔ Wnt3a/R-spondin</b></td><td class="bad">보강 필요 — 조성 라벨이 CHIR 쪽에만 있다</td></tr>
+  </table>
+  <p>Wnt 쌍이 상업적으로 가장 중요한데 지금은 못 돌린다. 여는 방법은 <b>ENR 계열 오가노이드의 scRNA 조성 라벨</b> 추가:
+  <b>INT-02</b>(GSE92332 장, 1순위) · LIV-14(GSE120067 간) · LUN-21(GSE144553 폐).</p>
+  <div class="warn">
+    <p style="margin:0"><b>미리 적어 두는 실패 조건</b> — LOMO 성능이 같은-분자 홀드아웃 대비 크게 떨어지면
+    경로 좌표는 조직·연구 안에서만 유효하고 <b>L2(치환)는 성립하지 않는다.</b> 후퇴 지점은 L1·L4
+    (한 랩·한 프로토콜 안의 예측과 공정 관리)다.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="n">7</span>이미 접은 가설 · 알려진 위험</h2>
+  <table>
+    <tr><th>항목</th><th>상태 · 대응</th></tr>
+    <tr><td class="bad">F2 bulk 디컨볼루션으로 조성 추정</td><td><b>기각</b> — 오차 0.156 &gt; 변화량 0.064. 원인은 참조 품질(유형 간 r 0.87~0.97).
+        조성은 scRNA에서 직접, bulk는 DEG 시그니처로</td></tr>
+    <tr><td>연구가 4개 — 폴드가 4개뿐</td><td>신뢰구간 함께 보고. 연구 추가가 최우선</td></tr>
+    <tr><td>특징 23 vs 조건 54 — 빠듯</td><td>정규화 선형부터. 특징 축소안 병행</td></tr>
+    <tr><td>LUN-17 배치 교란 — 초기 시점 처리군이 배치와 겹침</td><td>배치를 공변량으로 넣거나 day 21만 사용</td></tr>
+    <tr><td>주석이 마커 argmax · 경로 지도가 사람의 가정</td><td>양성 대조(1차 AT2 → differentiated 0.92) · 발현 주축 상관(d_bmp r=−0.93)으로 검증</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2><span class="n">8</span>지금 위치와 다음 한 걸음</h2>
+  <table>
+    <tr><td style="width:38px"><b class="ok">완료</b></td><td>카탈로그 108 · 경로 인코딩 · DEG 검증 · scRNA 조성 라벨 54조건 · <b>T00 기준선 0.1244</b></td></tr>
+    <tr><td><b>다음</b></td><td><b>T01</b> — 조성 자체가 아니라 <b>대조군 대비 변화(Δ)</b>를 맞힌다. 입력 delta가 이미 대조군 기준이라 자연스럽고 B0(Δ=0)와 바로 비교된다</td></tr>
+    <tr><td><b>T02</b></td><td><b>LOMO</b> — 위 RQ의 본 검정. TGFβ 쌍부터</td></tr>
+    <tr><td><b>병행</b></td><td>INT-02 조성 라벨 추가 → Wnt 치환 쌍 개방</td></tr>
+  </table>
+</section>
+
+</div>
+
+<div class="foot">
+  <span>설계 원문 docs/design.md §0 · 기준선 research/improve/T00_baseline · 카탈로그 catalog/README.md · 추적 MLflow</span>
+  <span class="r">내부용</span>
+</div>
+
+</body>
+</html>

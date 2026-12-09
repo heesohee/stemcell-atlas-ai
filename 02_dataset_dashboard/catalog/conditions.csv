@@ -1,0 +1,87 @@
+dataset_id,study,sample_id,sample_title,group,medium,is_control,species,cell_line,day,note,format,smoke
+LIV-01,LIV,GSM5641666,53C,control,HBO-CM,1,human,2253,,HBO complete medium (Wnt3a + R-spondin 조건배지 포함),organoid,0
+LIV-01,LIV,GSM5641670,57C,control,HBO-CM,1,human,2257,,HBO complete medium,organoid,0
+LIV-01,LIV,GSM5641668,54C,control,HBO-CM,1,human,2254,,HBO complete medium,organoid,0
+LIV-01,LIV,GSM5641667,57-R,minus_rspo,HBO-R,0,human,2257,,R-spondin 제거 · Wnt3a 유지,organoid,0
+LIV-01,LIV,GSM5641675,53-R,minus_rspo,HBO-R,0,human,2253,,R-spondin 제거 · Wnt3a 유지,organoid,0
+LIV-01,LIV,GSM5641676,54-R,minus_rspo,HBO-R,0,human,2254,,R-spondin 제거 · Wnt3a 유지,organoid,0
+LIV-01,LIV,GSM5641672,53-W,minus_wnt,HBO-W,0,human,2253,,Wnt3a 제거 + DKK 투여 (억제제까지 더함),organoid,0
+LIV-01,LIV,GSM5641673,54-W,minus_wnt,HBO-W,0,human,2254,,Wnt3a 제거 + DKK 투여,organoid,0
+LIV-01,LIV,GSM5641674,57-W,minus_wnt,HBO-W,0,human,2257,,Wnt3a 제거 + DKK 투여,organoid,0
+LIV-01,LIV,GSM5641669,53-W-R,minus_wnt_rspo,HBO-WR,0,human,2253,,Wnt3a · R-spondin 둘 다 제거,organoid,0
+LIV-01,LIV,GSM5641671,57-W-R,minus_wnt_rspo,HBO-WR,0,human,2257,,Wnt3a · R-spondin 둘 다 제거,organoid,0
+STO-01,STO,GSM7067874,con-1,control,CM,1,mouse,WT,2,위 오가노이드 complete medium (조성은 논문 Methods 확인 필요),organoid,0
+STO-01,STO,GSM7067875,con-2,control,CM,1,mouse,WT,2,위 오가노이드 complete medium,organoid,0
+STO-01,STO,GSM7067868,con-noggin-1,noggin_wd,CM-N,0,mouse,WT,2,Noggin 제거 → BMP 억제가 풀려 활성 상승,organoid,0
+STO-01,STO,GSM7067869,con-noggin-2,noggin_wd,CM-N,0,mouse,WT,2,Noggin 제거,organoid,0
+STO-01,STO,GSM7067870,con-noggin+BMP4-1,noggin_wd_bmp4,CM-N+B,0,mouse,WT,2,Noggin 제거 + BMP4 투여 (억제 해제 + 리간드),organoid,0
+STO-01,STO,GSM7067871,con-noggin-EGF+BMP4-1,noggin_egf_wd_bmp4,CM-NE+B,0,mouse,WT,2,Noggin · EGF 제거 + BMP4,organoid,0
+STO-01,STO,GSM7067878,BMP4-1,bmp4,DM-B,0,mouse,WT,2,BMP4 투여,organoid,0
+STO-01,STO,GSM7067879,BMP4-2,bmp4,DM-B,0,mouse,WT,2,BMP4 투여,organoid,0
+STO-01,STO,GSM7067880,EB-1,egf_bmp4,DM-Pit,0,mouse,WT,2,EGF + BMP4 (EGF는 기본 배지에도 있어 delta 0으로 둠 — 확인 필요),organoid,0
+STO-01,STO,GSM7067881,EB-2,egf_bmp4,DM-Pit,0,mouse,WT,2,EGF + BMP4,organoid,0
+STO-01,STO,GSM7067882,ISX9-1,isx9,DM-I,0,mouse,WT,2,ISX-9 (neurogenin 유도제) — 경로 열에 없음,organoid,0
+STO-01,STO,GSM7067883,ISX9-2,isx9,DM-I,0,mouse,WT,2,ISX-9,organoid,0
+STO-01,STO,GSM7067876,BI-1,bmp4_isx9,DM-Pa,0,mouse,WT,2,BMP4 + ISX-9,organoid,0
+STO-01,STO,GSM7067877,BI-2,bmp4_isx9,DM-Pa,0,mouse,WT,2,BMP4 + ISX-9,organoid,0
+STO-01,STO,GSM7067872,NRC-1,nrc,NRC,0,mouse,WT,2,Noggin + Rspo1 + CHIR (CHIR = GSK3 억제로 Wnt 상승; Noggin·Rspo1은 기본 배지 추정),organoid,0
+STO-01,STO,GSM7067873,NRC-2,nrc,NRC,0,mouse,WT,2,Noggin + Rspo1 + CHIR,organoid,0
+STO-01,STO,GSM7067884,NRCA-1,nrca,NRCA,0,mouse,WT,2,NRC + A83-01 (TGF-beta 억제),organoid,0
+STO-01,STO,GSM7067885,NRCA-2,nrca,NRCA,0,mouse,WT,2,NRC + A83-01,organoid,0
+STO-01,STO,GSM7067886,human con-1,control,CM,1,human,sleeve_gastrectomy,2,사람 위 오가노이드 complete medium,organoid,0
+STO-01,STO,GSM7067887,human con-2,control,CM,1,human,sleeve_gastrectomy,2,사람 위 오가노이드 complete medium,organoid,0
+STO-01,STO,GSM7067890,human EB-1,egf_bmp4,DM-Pit,0,human,sleeve_gastrectomy,2,EGF + BMP4,organoid,0
+STO-01,STO,GSM7067891,human EB-2,egf_bmp4,DM-Pit,0,human,sleeve_gastrectomy,2,EGF + BMP4,organoid,0
+STO-01,STO,GSM7067888,human BIM-1,bim,HDM-Pa,0,human,sleeve_gastrectomy,2,BMP4 + Metformin + DY131 + PD0325901(MEK 억제) + ISX-9,organoid,0
+STO-01,STO,GSM7067889,human BIM-2,bim,HDM-Pa,0,human,sleeve_gastrectomy,2,BMP4 + Metformin + DY131 + PD0325901 + ISX-9,organoid,0
+STO-01,STO,GSM7067892,human IXA-1,ixa,HDM-C,0,human,sleeve_gastrectomy,2,Noggin + Rspo1 + SB431542(TGF-beta 억제) + IXA4 + CHIR,organoid,0
+STO-01,STO,GSM7067893,human IXA-2,ixa,HDM-C,0,human,sleeve_gastrectomy,2,Noggin + Rspo1 + SB431542 + IXA4 + CHIR,organoid,0
+LUN-17,LUN,3768-TF-1,CK + AB Day 1,ck_ab_d1,CK+AB,0,human,fetal,1,,organoid,0
+LUN-17,LUN,3768-TF-2,CK + AB Day 6,ck_ab_d6,CK+AB,0,human,fetal,6,,organoid,0
+LUN-17,LUN,4962-TF-2,CK + AB Day 21,ck_ab_d21,CK+AB,0,human,fetal,21,,organoid,0
+LUN-17,LUN,2379-TF-3,CK + DCI Day 1,ck_dci_d1,CK+DCI,0,human,fetal,1,,organoid,0
+LUN-17,LUN,2379-TF-4,CK + DCI Day 6,ck_dci_d6,CK+DCI,0,human,fetal,6,,organoid,0
+LUN-17,LUN,4962-TF-1,CK + DCI Day 21,ck_dci_d21,CK+DCI,0,human,fetal,21,,organoid,0
+LUN-17,LUN,2379-TF-1,Lung Progenitor (Bud Tip) Organoids,progenitor_3f,3F,1,human,fetal,0,분화 전 출발 상태 — 이 연구의 대조군,organoid,0
+LUN-17,LUN,4427-TF-2,CK + AB Day 120,sfff_from_ck_ab,SFFF-noFGF10,0,human,fetal,120,SFFF 조성이 논문에 없다(다른 논문 인용) — 경로 벡터 미확인,organoid,0
+LUN-17,LUN,4428-TF-2,CK + DCI Day 120,sfff_from_ck_dci,SFFF-noFGF10,0,human,fetal,120,같음,organoid,0
+LUN-17,LUN,4429-TF-2,Primary AT2 Organoid,sfff_primary_at2,SFFF-noFGF10,0,human,adult,120,성체 1차 AT2 — SFFF 조성 미확인,organoid,0
+HRT-06,HRT,EB_AM_d10,EB AM d10,eb_am_d10,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,10.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_AM_d12,EB AM d12,eb_am_d12,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,12.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_AM_d14,EB AM d14,eb_am_d14,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,14.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_AM_d21,EB AM d21,eb_am_d21,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,21.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_AM_d5,EB AM d5,eb_am_d5,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,5.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_AM_d7,EB AM d7,eb_am_d7,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,7.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_AM_d8,EB AM d8,eb_am_d8,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,8.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d10,EB VM d10,eb_vm_d10,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,10.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d12,EB VM d12,eb_vm_d12,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,12.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d14,EB VM d14,eb_vm_d14,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,14.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d18,EB VM d18,eb_vm_d18,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,18.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d21,EB VM d21,eb_vm_d21,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,21.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d5,EB VM d5,eb_vm_d5,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,5.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d7,EB VM d7,eb_vm_d7,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,7.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_VM_d8,EB VM d8,eb_vm_d8,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,8.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,embryoid_body,0
+HRT-06,HRT,EB_shared_d4,EB shared d4,eb_shared_d4,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,4.0,계통 분기 전,embryoid_body,0
+HRT-06,HRT,EHT_AM_m12,EHT AM m12,eht_am_m12,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,365.3,AM=심방(레티노산) · VM=심실 · shared=분화 전,engineered_tissue,0
+HRT-06,HRT,EHT_AM_m5,EHT AM m5,eht_am_m5,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,152.2,AM=심방(레티노산) · VM=심실 · shared=분화 전,engineered_tissue,0
+HRT-06,HRT,EHT_VM_m11,EHT VM m11,eht_vm_m11,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,334.8,AM=심방(레티노산) · VM=심실 · shared=분화 전,engineered_tissue,0
+HRT-06,HRT,EHT_VM_m12,EHT VM m12,eht_vm_m12,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,365.3,AM=심방(레티노산) · VM=심실 · shared=분화 전,engineered_tissue,0
+HRT-06,HRT,EHT_VM_m5,EHT VM m5,eht_vm_m5,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,152.2,AM=심방(레티노산) · VM=심실 · shared=분화 전,engineered_tissue,0
+HRT-06,HRT,Mon_AM_m12,Mon AM m12,mon_am_m12,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,365.3,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_AM_m5,Mon AM m5,mon_am_m5,CM-atrial,0,human,HES3_NKX2-5GFP_NR2F2mCherry,152.2,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d10,Mon VM d10,mon_vm_d10,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,10.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d11,Mon VM d11,mon_vm_d11,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,11.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d12,Mon VM d12,mon_vm_d12,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,12.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d13,Mon VM d13,mon_vm_d13,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,13.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d14,Mon VM d14,mon_vm_d14,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,14.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d4,Mon VM d4,mon_vm_d4,CM-ventricular,1,human,HES3_NKX2-5GFP_NR2F2mCherry,4.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d5,Mon VM d5,mon_vm_d5,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,5.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d7,Mon VM d7,mon_vm_d7,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,7.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d8,Mon VM d8,mon_vm_d8,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,8.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_d9,Mon VM d9,mon_vm_d9,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,9.0,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_m11,Mon VM m11,mon_vm_m11,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,334.8,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+HRT-06,HRT,Mon_VM_m5,Mon VM m5,mon_vm_m5,CM-ventricular,0,human,HES3_NKX2-5GFP_NR2F2mCherry,152.2,AM=심방(레티노산) · VM=심실 · shared=분화 전,monolayer,0
+LUN-06,LUN2,KA_3D,3D sphere culture,3d_sphere,CK+DCI-iAT2,1,human,iPSC-derived iAT2,,"iAT2 3D 구체 — 표준 배양, 이 연구의 대조군",organoid,0
+LUN-06,LUN2,KA_2D,2D submerged culture,2d_submerged,CK+DCI-iAT2,0,human,iPSC-derived iAT2,,,monolayer,0
+LUN-06,LUN2,KA_ALI,Air-liquid interface,ali,CK+DCI-iAT2,0,human,iPSC-derived iAT2,,,air_liquid_interface,0
+LUN-06,LUN2,KA_smoke,ALI + cigarette smoke,ali_smoke,CK+DCI-iAT2,0,human,iPSC-derived iAT2,,5% 담배연기 노출 — 경로가 아니라 스트레스 노출이라 따로 표시,air_liquid_interface,1

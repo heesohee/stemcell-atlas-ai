@@ -1,0 +1,66 @@
+{
+  "track": "F",
+  "trial": "T00",
+  "date": "2026-12-09",
+  "target": "composition",
+  "study": "LUN",
+  "task": "조건 경로 벡터 -> 세포 유형 비율",
+  "n_condition": 7,
+  "n_eval_condition": 6,
+  "n_study": 1,
+  "n_celltype": 8,
+  "n_pathway_total": 23,
+  "n_pathway_varied": 7,
+  "varied_pathways": [
+    "d_bmp",
+    "d_camp",
+    "d_gc",
+    "d_ra",
+    "d_tgfb",
+    "f_logday",
+    "f_fmt_organoid"
+  ],
+  "n_missing_pathway_condition": 0,
+  "baselines": {
+    "B0_control": {
+      "mae": 0.1075,
+      "r": 0.314,
+      "top_err": 0.2312,
+      "n_condition": 6
+    },
+    "B1_mean": {
+      "mae": 0.1157,
+      "r": 0.2,
+      "top_err": 0.3093,
+      "n_condition": 6
+    },
+    "B2_deconvolution_ref": {
+      "mae": 0.1558,
+      "r": 0.564,
+      "n_condition": 6,
+      "note": "참고용 — analysis/decon 결과"
+    }
+  },
+  "chosen_baseline": "B0_control",
+  "T00_mae": 0.1075,
+  "success_rule": "새 방법은 T00 대비 MAE 15% 이상 감소 + 평가 조건 과반에서 T00 이상 + 순열 p<0.05",
+  "success_threshold_mae": 0.0914,
+  "degeneracy": {
+    "n_condition": 7,
+    "n_unique_feature": 7,
+    "n_degenerate_pair": 0
+  },
+  "noise_ceiling": {
+    "mae": 0.0,
+    "r": 1.0,
+    "top_err": 0.0,
+    "n_condition": 6
+  },
+  "room_for_model": 0.1075,
+  "min_data_rule": {
+    "n_condition": 30,
+    "n_study": 4,
+    "met": false
+  },
+  "verdict": "자료 부족 — F3 모델 Trial 의 성능 수치를 결론으로 쓰지 않는다"
+}

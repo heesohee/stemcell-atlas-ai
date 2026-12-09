@@ -1,0 +1,79 @@
+study,medium,component,concentration,source
+STO,CM,EGF,50 ng/ml,Table S1 + Fig 1e
+STO,CM,Noggin,100 ng/ml,Table S1 + Fig 1e
+STO,CM,Rspondin1,500 ng/ml,Table S1 + Fig 1e
+STO,CM,CHIR-99021,5 uM,Table S1 + Fig 1e
+STO,CM,FGF10,100 ng/ml,Table S1 + Fig 1e
+STO,CM,Gastrin,10 nM,Table S1 + Fig 1e
+STO,CM,SB431542,10 uM,Table S1 + Fig 1e
+STO,CM,Y-27632,10 uM,Table S1 + Fig 1e
+STO,CM-N,EGF,50 ng/ml,CM 에서 Noggin 만 뺀 조건 (GEO 'Noggin withdrawal')
+STO,CM-N,Rspondin1,500 ng/ml,
+STO,CM-N,CHIR-99021,5 uM,
+STO,CM-N,FGF10,100 ng/ml,
+STO,CM-N,Gastrin,10 nM,
+STO,CM-N,SB431542,10 uM,
+STO,CM-N,Y-27632,10 uM,
+STO,CM-N+B,EGF,50 ng/ml,CM − Noggin + BMP4
+STO,CM-N+B,Rspondin1,500 ng/ml,
+STO,CM-N+B,CHIR-99021,5 uM,
+STO,CM-N+B,FGF10,100 ng/ml,
+STO,CM-N+B,Gastrin,10 nM,
+STO,CM-N+B,SB431542,10 uM,
+STO,CM-N+B,Y-27632,10 uM,
+STO,CM-N+B,BMP4,20 ng/ml,
+STO,CM-NE+B,Rspondin1,500 ng/ml,CM − Noggin − EGF + BMP4
+STO,CM-NE+B,CHIR-99021,5 uM,
+STO,CM-NE+B,FGF10,100 ng/ml,
+STO,CM-NE+B,Gastrin,10 nM,
+STO,CM-NE+B,SB431542,10 uM,
+STO,CM-NE+B,Y-27632,10 uM,
+STO,CM-NE+B,BMP4,20 ng/ml,
+STO,DM-Pit,EGF,50 ng/ml,Fig 1e (basal + EGF + BMP4)
+STO,DM-Pit,BMP4,20 ng/ml,Fig 1e
+STO,DM-Pa,BMP4,20 ng/ml,Fig 1e (basal + BMP4 + Isx-9)
+STO,DM-Pa,Isx-9,20 uM,Fig 1e
+STO,DM-B,BMP4,20 ng/ml,DM-Pa 의 단일 성분 대조 (basal + BMP4)
+STO,DM-I,Isx-9,20 uM,DM-Pa 의 단일 성분 대조 (basal + Isx-9)
+STO,NRC,Noggin,100 ng/ml,본문 'add Noggin Rspondin1 and CHIR-99021 in basal culture medium'
+STO,NRC,Rspondin1,500 ng/ml,
+STO,NRC,CHIR-99021,5 uM,
+STO,NRCA,Noggin,100 ng/ml,본문 'NRCA: addition of A83-01 in NRC medium' (= Fig 1e DM-C)
+STO,NRCA,Rspondin1,500 ng/ml,
+STO,NRCA,CHIR-99021,5 uM,
+STO,NRCA,A-83-01,2 uM,
+STO,HDM-Pa,BMP4,20 ng/ml,본문 'BIMDP: BMP4 Isx-9 Metformin DY131 and PD0325901'
+STO,HDM-Pa,Isx-9,20 uM,
+STO,HDM-Pa,Metformin,100 uM,
+STO,HDM-Pa,DY131,5 uM,
+STO,HDM-Pa,PD0325901,2 uM,
+STO,HDM-C,Noggin,100 ng/ml,본문 'NRCSI: Noggin R-spondin1 CHIR-99021 SB431542 and IXA4'
+STO,HDM-C,Rspondin1,500 ng/ml,
+STO,HDM-C,CHIR-99021,5 uM,
+STO,HDM-C,SB431542,10 uM,
+STO,HDM-C,IXA4,10 uM,
+LIV,HBO-CM,Wnt3a,조건배지,GSE186249 시리즈 설명 (HBO complete medium 은 Wnt3a · R-spondin 조건배지를 포함)
+LIV,HBO-CM,Rspondin1,조건배지,
+LIV,HBO-W,Rspondin1,조건배지,'- WNT + DKK' — Wnt3a 빼고 DKK 추가
+LIV,HBO-W,DKK,,
+LIV,HBO-R,Wnt3a,조건배지,'- RSPO + WNT'
+LIV,HBO-WR,,,'- RSPO - WNT' — 둘 다 뺌 (성분 없음)
+LUN,3F,CHIR-99021,3 uM,Frum 2023 Methods (BTP 유지 배지)
+LUN,3F,FGF7,10 ng/ml,Frum 2023 Methods
+LUN,3F,Retinoic acid,50 nM,Frum 2023 Methods (ATRA)
+LUN,CK+AB,CHIR-99021,3 uM,"Frum 2023 — CK(CHIR+KGF) + AB(A-8301+BMP4), ATRA 제거"
+LUN,CK+AB,FGF7,10 ng/ml,
+LUN,CK+AB,A-83-01,1 uM,
+LUN,CK+AB,BMP4,100 ng/ml,
+LUN,CK+DCI,CHIR-99021,3 uM,"Frum 2023 — CK + DCI(Dexamethasone·cAMP·IBMX)"
+LUN,CK+DCI,FGF7,10 ng/ml,
+LUN,CK+DCI,Dexamethasone,,
+LUN,CK+DCI,8-Br-cAMP,,
+LUN,CK+DCI,IBMX,,
+HRT,CM-ventricular,,,"Snabel 2025 — 심실 분화 기본 조건(레티노산 없음). 이 연구의 기준"
+HRT,CM-atrial,Retinoic acid,,"Snabel 2025 초록: 'Retinoic acid ... promotes atrial cardiomyocyte differentiation'"
+LUN2,CK+DCI-iAT2,CHIR-99021,,"Abo 2022 — iAT2 유지 배지(CK+DCI). 네 조건 모두 같은 배지이고 배양 형식만 다르다"
+LUN2,CK+DCI-iAT2,FGF7,,
+LUN2,CK+DCI-iAT2,Dexamethasone,,
+LUN2,CK+DCI-iAT2,8-Br-cAMP,,
+LUN2,CK+DCI-iAT2,IBMX,,

@@ -221,3 +221,45 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ──────────────────────────────────────────────────────────────
+# stemcell-atlas-ai 프로젝트 규칙
+# ──────────────────────────────────────────────────────────────
+
+# 입력 데이터 (01_data_discovery/fetch.sh 로 내려받는다) · 모든 산출물 (스크립트로 재생성)
+.input/
+.output/
+
+# 위쪽 Python 템플릿의 build/ · lib/ 규칙이 우리 소스 폴더를 먹지 않게 되살린다
+!02_dataset_dashboard/build/
+!02_dataset_dashboard/build/**
+02_dataset_dashboard/build/__pycache__/
+
+# 완성 HTML 은 추적하지 않는다. 단 아래 둘은 소스라 추적한다:
+#  - 07_research_portal/docs/*.html        한장 보고서 PDF 를 만드는 원본
+#  - 02_dataset_dashboard/app/static/*.html 대시보드 UI
+*.html
+!*_template.html
+!07_research_portal/docs/*.html
+!02_dataset_dashboard/app/static/*.html
+
+# 대시보드 스냅샷은 산출물 (build_snapshot.py 로 재생성)
+catalog_snapshot_*.html
+
+# 큰 행렬 · 원시 데이터는 Git 밖에 둔다 (README §4)
+*.h5ad
+*.h5
+*.csv.gz
+*.tar
+*.rds
+
+# R / macOS
+.Rhistory
+.RData
+.DS_Store
+~$*
+
+# Claude Code 개인 설정
+
+# MLflow 가 실행 폴더에 흩뿌릴 때를 대비 (정상 저장소는 .output/mlflow/)
+mlruns/
