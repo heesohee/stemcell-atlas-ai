@@ -202,16 +202,21 @@ def main():
                     print(f"  {fp.name}: QC 통과 세포 없음", file=sys.stderr)
                     continue
                 got[(m.group(1), spec["species"](m))] = res
+        # 정규화 기준은 **종별로** 낸다. 사람과 생쥐를 한 분포에 넣으면 같은 유전자 기호라도
+        # 발현 척도가 달라 한쪽이 통째로 밀린다 (2026-12-10 에 찾은 버그).
         pooled = {}
-        for g in wanted:
-            vals = [r[0][g] for r in got.values() if g in r[0]]
-            if vals:
-                allv = np.concatenate(vals)
-                pooled[g] = (float(allv.mean()), float(allv.std()))
-        # 2패스: 공유 기준으로 배정
+        for species in {sp for _, sp in got}:
+            ps = {}
+            for g in wanted:
+                vals = [r[0][g] for (smp, sp), r in got.items() if sp == species and g in r[0]]
+                if vals:
+                    allv = np.concatenate(vals)
+                    ps[g] = (float(allv.mean()), float(allv.std()))
+            pooled[species] = ps
+        # 2패스: 같은 종 안에서 공유한 기준으로 배정
         comp, cls, qc = {}, {}, {}
         for (sample, species), (norm, ok, totals) in got.items():
-            lab, margin, found, ntypes = assign(norm, marker_sets, pooled)
+            lab, margin, found, ntypes = assign(norm, marker_sets, pooled[species])
             key = (species, sample)
             comp[key] = pd.Series(lab).value_counts(normalize=True)
             c = pd.Series([cls_of.get(x, "unassigned") for x in lab]).value_counts(normalize=True)
