@@ -1,0 +1,8 @@
+dataset_id,n_files,bytes,n_bad,bad_files,in_catalog,accession,modality,tissue
+HRT-06,4,81362855,0,,예,GSE263193,scRNA-seq,heart
+LIV-01,2,1028557,0,,예,GEO GSE186249; PMID 41071713,bulk RNA-seq,liver
+LIV-03,6,19479083,0,,예,GSE228249,bulk RNA-seq,liver
+LUN-06,5,82849040,0,,예,GSE184142,scRNA-seq,lung
+LUN-17,10,287536391,0,,예,E-MTAB-12960,scRNA-seq,lung
+STO-01,27,18777408,0,,예,GEO GSE226195 (super GSE226201); PMID 40377813,bulk RNA-seq,stomach
+STO-02,12,151195038,0,,예,GEO GSE226196; PMID 40377813,scRNA-seq 10x,stomach

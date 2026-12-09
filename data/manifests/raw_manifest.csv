@@ -1,0 +1,67 @@
+dataset_id,path,bytes,state,note,sha256
+HRT-06,HRT-06/GSE263193_barcodes.tsv.gz,40278,정상,압축 해제 확인 (536346 바이트 읽음),bd1fb930cfaed5f83140471e9e727fe010bb019d95cda346402b3896d1d3742f
+HRT-06,HRT-06/GSE263193_genes.tsv.gz,75182,정상,압축 해제 확인 (153514 바이트 읽음),7b328a96ed9c2c8031b535d0bd40a5349eae6be9439af5177616b7e9b3ab4fd6
+HRT-06,HRT-06/GSE263193_seurat_metadata.tsv.gz,716986,정상,압축 해제 확인 (1048576 바이트 읽음),041e7029424a2a512ca94efeb2866b534a434fd4264a0913470faae252e7eedb
+HRT-06,HRT-06/GSE263193_seurat_sf_counts.mtx.gz,80530409,정상,압축 해제 확인 (1048576 바이트 읽음),eae156f057adb9763bced312bf9b1d1333e41f4bf025acd2c423b156575bf384
+LIV-01,LIV-01/GSE186249_normalized.csv.gz,471126,정상,압축 해제 확인 (1048576 바이트 읽음),f25adbb9a4ed20a18d475c19abd725606bdf6072d72d196704a94658bf99217d
+LIV-01,LIV-01/GSE186249_raw.csv.gz,557431,정상,압축 해제 확인 (1048576 바이트 읽음),7d8d684755391d72264d83e9d9bcd0c7a0793d7fafbac9467971a6527ce6eb1e
+LIV-03,LIV-03/GSE228249_count.csv.gz,965789,정상,압축 해제 확인 (1048576 바이트 읽음),d59d18de977d9a4156a345a7c662b1ba5eef1521cbcb035d2ea88293edfab866
+LIV-03,LIV-03/GSE228249_count_66samples.csv.gz,1916410,정상,압축 해제 확인 (1048576 바이트 읽음),ae7ae407aacab7ddecd111d89d321af65532ba6c4fcd65c73ff2380a3e2e8cfe
+LIV-03,LIV-03/GSE228249_count_82samples.csv.gz,2353370,정상,압축 해제 확인 (1048576 바이트 읽음),90be79cdc97aa31943504bbf1a1b298c3cf8825fb9e5bd7b102f0ada3a3b1727
+LIV-03,LIV-03/GSE228249_log2TPMp1.csv.gz,2539053,정상,압축 해제 확인 (1048576 바이트 읽음),775df7e0d05c47b09169ec687a58f3fd277af8c1073bfb762181060da180dd51
+LIV-03,LIV-03/GSE228249_log2TPMp1_66samples.csv.gz,5205455,정상,압축 해제 확인 (1048576 바이트 읽음),907bdcd03ae844a16d704f4831a5a91d346387f976728156f29157fadf108043
+LIV-03,LIV-03/GSE228249_log2TPMp1_82samples.csv.gz,6499006,정상,압축 해제 확인 (1048576 바이트 읽음),de6cb1962b7366ed02f4b53d9dc5516f47b55fda0a18b65a888f59be55e874d2
+LUN-06,LUN-06/GSE184142_RAW.tar,41431040,정상,tar 항목 4개,26c443c29c7af0b278a8fa53362f7a697f1fbb3c002a15ae495d8d5cb3656a7e
+LUN-06,LUN-06/_extracted/GSM5578504_KA_2D_filtered_feature_bc_matrix.h5,8050324,정상,HDF5 그룹 ['matrix'],33569e00c52de7892f5dc5972d2216a39db9987635cc4d59c5e1055855d79df0
+LUN-06,LUN-06/_extracted/GSM5578505_KA_3D_filtered_feature_bc_matrix.h5,14767468,정상,HDF5 그룹 ['matrix'],57ea95d3b0716e41331a29b88a879d9bfaffbedf5126cc437d1d562181021b3b
+LUN-06,LUN-06/_extracted/GSM5578506_KA_ALI_filtered_feature_bc_matrix.h5,9811225,정상,HDF5 그룹 ['matrix'],c2a5c9e0a9bb9a398674533dff865a8a573d71cc51f83257456f43d486fa4d34
+LUN-06,LUN-06/_extracted/GSM5578507_KA_smoke_filtered_feature_bc_matrix.h5,8788983,정상,HDF5 그룹 ['matrix'],83005d9785febd11ad6c17770b2d61bfc87cb4a4f35b34074a1babbc334a9f0a
+LUN-17,LUN-17/2379-TF-1_filtered_feature_bc_matrix.h5,10715018,정상,HDF5 그룹 ['matrix'],04fced37d83ec1dcaa7e0c707b28c69a6061b81d499d1e06c7b3e0bd88f999c9
+LUN-17,LUN-17/2379-TF-3_filtered_feature_bc_matrix.h5,22486055,정상,HDF5 그룹 ['matrix'],a22fda3761ce433fb6aa3678f3774b09a5c64791d203518e8a35b516614fe98e
+LUN-17,LUN-17/2379-TF-4_filtered_feature_bc_matrix.h5,12744946,정상,HDF5 그룹 ['matrix'],1ca488367d05e346fb8032c77449f09c57cf8f4fcad52967b641b5553d014442
+LUN-17,LUN-17/3768-TF-1_filtered_feature_bc_matrix.h5,38886837,정상,HDF5 그룹 ['matrix'],7f2d21bb50b6621f5390aeda367145ff52d127838f9d6a786328a20e04f17b95
+LUN-17,LUN-17/3768-TF-2_filtered_feature_bc_matrix.h5,34905001,정상,HDF5 그룹 ['matrix'],14452b3c5990604e1b57d2a5e3baca7727a8297b9702dbd00a2b0e1b72663ac3
+LUN-17,LUN-17/4427-TF-2_filtered_feature_bc_matrix.h5,45617389,정상,HDF5 그룹 ['matrix'],7d9b1dbebe5de243c57b35aa582d674dd8ba0c7f7208296b926aa4d9b611e5f3
+LUN-17,LUN-17/4428-TF-2_filtered_feature_bc_matrix.h5,35507826,정상,HDF5 그룹 ['matrix'],10f38b50d0619f0dee8857146b1a419995fe6caff570f8504dd46652c5855893
+LUN-17,LUN-17/4429-TF-2_filtered_feature_bc_matrix.h5,39756810,정상,HDF5 그룹 ['matrix'],4585f42bd72b671070e465c4cd7204601b15ec6a3ffab518e26b99cdc900c7a8
+LUN-17,LUN-17/4962-TF-1_filtered_feature_bc_matrix.h5,26229571,정상,HDF5 그룹 ['matrix'],8107671d0e756998e3f3452479233db4b01ed465d5bc9e5e473a4272be9bbb37
+LUN-17,LUN-17/4962-TF-2_filtered_feature_bc_matrix.h5,20686938,정상,HDF5 그룹 ['matrix'],9a60dfff86ba8ff3c957de15845a3b6af5275a585b85da88ded077bb31c3f0e7
+STO-01,STO-01/GSE226195_RAW.tar,9400320,정상,tar 항목 26개,9f7f2c1b6867326e53d37557bf787500d7d6d8ad8ca983a862253f8a1b462411
+STO-01,STO-01/_extracted/GSM7067868_A-1.exp.csv.gz,319822,정상,압축 해제 확인 (1048576 바이트 읽음),c011cdb927bbaf0a26198d46c6d734939834c71f372450a247729aa1b13795d7
+STO-01,STO-01/_extracted/GSM7067869_A-2.exp.csv.gz,326437,정상,압축 해제 확인 (1048576 바이트 읽음),f9189454caecca619e1bb962df7d8d7f330434def54ff970661a3c413d09c56b
+STO-01,STO-01/_extracted/GSM7067870_B-1.exp.csv.gz,296726,정상,압축 해제 확인 (1048576 바이트 읽음),6742b047a00dcf226b8b4da99eb65b10adb1244948bad6d9ea4da26b2b8051ab
+STO-01,STO-01/_extracted/GSM7067871_C-1.exp.csv.gz,282948,정상,압축 해제 확인 (1048576 바이트 읽음),a2e936b201d0de6aaa7bd5d9fee3ea524549413edf45bd77cb6043ef90cf3855
+STO-01,STO-01/_extracted/GSM7067872_D-1.exp.csv.gz,310210,정상,압축 해제 확인 (1048576 바이트 읽음),423b7a1c00f746237d0c21cdf04c4c9fc38b48436a2fd1244b1ff1b0583d7618
+STO-01,STO-01/_extracted/GSM7067873_D-2.exp.csv.gz,294421,정상,압축 해제 확인 (1048576 바이트 읽음),6270297d7d6c8b422612a1edf0cac2b4dde52eb0099bdda67f763ab70b5c17a5
+STO-01,STO-01/_extracted/GSM7067874_CON-1.exp.csv.gz,335724,정상,압축 해제 확인 (1048576 바이트 읽음),1c41583df1707cb61300d991f136a7ca266ae414778b611dacd6fc43190beaae
+STO-01,STO-01/_extracted/GSM7067875_CON-2.exp.csv.gz,321210,정상,압축 해제 확인 (1048576 바이트 읽음),05ae8b75266474e3a1218577520addea0e19dddfb8fd72a4de16835aa426148d
+STO-01,STO-01/_extracted/GSM7067876_BI-1.exp.csv.gz,342749,정상,압축 해제 확인 (1048576 바이트 읽음),d32a0edcc0496b2be73b5b8cb25ed24b11a049897d5268bf538046cd2b987f6e
+STO-01,STO-01/_extracted/GSM7067877_BI-2.exp.csv.gz,337379,정상,압축 해제 확인 (1048576 바이트 읽음),f4f9b9ace646690168d315fcb73ad3ebe5b0bd54497993b9263097509a71d522
+STO-01,STO-01/_extracted/GSM7067878_BMP4-1.exp.csv.gz,319588,정상,압축 해제 확인 (1048576 바이트 읽음),39277384e75aa5d19046625d4b20dcd5e26aad6539d60b479c648f7a83283707
+STO-01,STO-01/_extracted/GSM7067879_BMP4-2.exp.csv.gz,320222,정상,압축 해제 확인 (1048576 바이트 읽음),c5099ef8934fe3fec7384e0b26e5cc3134b1d2683feb595b01663af5cdeb07ae
+STO-01,STO-01/_extracted/GSM7067880_EB-1.exp.csv.gz,321512,정상,압축 해제 확인 (1048576 바이트 읽음),1d0004ec739aa221ea2234e1d3d08351d251ae677a5bde600f497fe829ef943f
+STO-01,STO-01/_extracted/GSM7067881_EB-2.exp.csv.gz,317835,정상,압축 해제 확인 (1048576 바이트 읽음),bd8c5101c16f1bcbb95134e88266f74baa2310289066c836e266288959eaddc9
+STO-01,STO-01/_extracted/GSM7067882_ISX9-1.exp.csv.gz,347003,정상,압축 해제 확인 (1048576 바이트 읽음),330c6b570d2b9334f06483c4c698133c7e5b3fcc04eca7d8b87c4a6f53082ef3
+STO-01,STO-01/_extracted/GSM7067883_ISX9-2.exp.csv.gz,346734,정상,압축 해제 확인 (1048576 바이트 읽음),97888dff28e279503a6ed70e4f9d0a93be2f3005cbabbc1f49cd1fff745ab829
+STO-01,STO-01/_extracted/GSM7067884_NRCA-1.exp.csv.gz,331910,정상,압축 해제 확인 (1048576 바이트 읽음),820a38056a86f012ee4169847fd9e36b1fc05d063391bd4c396c583bf09dedfb
+STO-01,STO-01/_extracted/GSM7067885_NRCA-2.exp.csv.gz,332203,정상,압축 해제 확인 (1048576 바이트 읽음),2ba73adacab99d62465230f39cccf276f563bb19c2757e4feff21b0c69976f02
+STO-01,STO-01/_extracted/GSM7067886_NC-1.csv.gz,407861,정상,압축 해제 확인 (1048576 바이트 읽음),41fdc6ff700eaba5a23441cd9aec1638d17ba5d614e9c8c7ff5b1b838105688c
+STO-01,STO-01/_extracted/GSM7067887_NC-2.csv.gz,462647,정상,압축 해제 확인 (1048576 바이트 읽음),5299c654f41152c323a8857a8028f1deb5fdf4b1e898edb6133a98289ac88f66
+STO-01,STO-01/_extracted/GSM7067888_BIM-1.csv.gz,454763,정상,압축 해제 확인 (1048576 바이트 읽음),ad3c77e16e6b650de2604f15055734fa9c749e2d63429df2a48b249bce5e9847
+STO-01,STO-01/_extracted/GSM7067889_BIM-2.csv.gz,469423,정상,압축 해제 확인 (1048576 바이트 읽음),07a733d27e5e6bf2f5dcaa51976b59c07200fe4b0195a23e2d15ff6e0336a98a
+STO-01,STO-01/_extracted/GSM7067890_EB-1.csv.gz,404840,정상,압축 해제 확인 (1048576 바이트 읽음),6dafa87d3553fa42f97d8b777eda6a66c530d473747592f04d98181de7bbcea0
+STO-01,STO-01/_extracted/GSM7067891_EB-2.csv.gz,444908,정상,압축 해제 확인 (1048576 바이트 읽음),3f77fb6e12312dc5e76b4218dd44662039282a4f7cc3d39c03ad08f7d94da4c6
+STO-01,STO-01/_extracted/GSM7067892_IXA-1.csv.gz,461052,정상,압축 해제 확인 (1048576 바이트 읽음),c705e7b5154b836b326ecef68a7171f54bba5811501df245bbb029cdc3110a4d
+STO-01,STO-01/_extracted/GSM7067893_IXA-2.csv.gz,466961,정상,압축 해제 확인 (1048576 바이트 읽음),5bf22dc949fc3374b9d4a83b791a5a08c972e1c6826dfa1de286d907b2e69d61
+STO-02,STO-02/GSE226196_RAW.tar,75601920,정상,tar 항목 11개,df246d53d66e5fd57ec44c1c3701da188aaa4b06c1ac7e49087e8571a1f06884
+STO-02,STO-02/_extracted/GSM7067894_CE_data.txt.gz,11979696,정상,압축 해제 확인 (1048576 바이트 읽음),c52a37cbabd1ea1ca9d4826a5a12db6a7bb67ec43833f27840b44704039c40fb
+STO-02,STO-02/_extracted/GSM7067895_CH_data.txt.gz,8277835,정상,압축 해제 확인 (1048576 바이트 읽음),7c14017ebe742c190f051961293c00f1b8cc8ce45a27454d1584ec51d4eb1a07
+STO-02,STO-02/_extracted/GSM7067896_CHT_data.txt.gz,12276662,정상,압축 해제 확인 (1048576 바이트 읽음),ea7d54c56370d9847d557ce04297493ee0fd05bdefa175653ec2a77a1be8371e
+STO-02,STO-02/_extracted/GSM7067897_WT_data.txt.gz,2249210,정상,압축 해제 확인 (1048576 바이트 읽음),d7ef531d765fcf319098aef80afd9179a5bfd016cdb50b16a34242b601e874e8
+STO-02,STO-02/_extracted/GSM7067898_BI_data.txt.gz,2830705,정상,압축 해제 확인 (1048576 바이트 읽음),f536740c58cda4fbbc476e3b6f161bfdaea1faa2c743abdaabfae24e52c97885
+STO-02,STO-02/_extracted/GSM7067899_EB_data.txt.gz,4092775,정상,압축 해제 확인 (1048576 바이트 읽음),d4e70c676bc3e20178de92afd67a07018d012b4487a6443327e77dcb663a437e
+STO-02,STO-02/_extracted/GSM7067900_IX_data.txt.gz,4301749,정상,압축 해제 확인 (1048576 바이트 읽음),c5cbc9b0eedf050c00082aa4767fe80e8efe33723126b0b514e644694d3c6cc2
+STO-02,STO-02/_extracted/GSM7067901_WT_data_mouse.txt.gz,8119337,정상,압축 해제 확인 (1048576 바이트 읽음),3c5fa3a2e32921b870389f5fd59377de71b8eb85fec2d86a487c60845ab64485
+STO-02,STO-02/_extracted/GSM7067902_BI_data_mouse.txt.gz,4165249,정상,압축 해제 확인 (1048576 바이트 읽음),a25f68514a0f43d89d7097b2c07cb69bcd267889d19c5def3ecc1ca57f43e5a1
+STO-02,STO-02/_extracted/GSM7067903_EB_data_mouse.txt.gz,2603840,정상,압축 해제 확인 (1048576 바이트 읽음),c2fd6bb2b0817544ad4ce2f4383515042d90cd48ee5358a381ea2d154b9e81e7
+STO-02,STO-02/_extracted/GSM7067904_NRC_data_mouse.txt.gz,14696060,정상,압축 해제 확인 (1048576 바이트 읽음),414a0628531983d8d8f0be5a4854fb635c47e255415c4f9ef3cbb82c35afcab7
