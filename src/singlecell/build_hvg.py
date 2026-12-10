@@ -35,7 +35,7 @@ import pandas as pd
 sys.path.insert(0, str(next(p for p in pathlib.Path(__file__).resolve().parents
                             if (p / "pyproject.toml").exists()) / "src"))
 from paths import OUTPUT, RAW                                        # noqa: E402
-from singlecell.build_reference import (CELLTYPES, MIN_COUNTS, READERS,  # noqa: E402
+from singlecell.build_reference import (MIN_COUNTS, MIN_SCORE, READERS,  # noqa: E402
                                         SOURCES, load_grouped, markers_for)
 
 N_HVG = 2000        # 군집에 쓸 고변동 유전자 수
@@ -140,8 +140,12 @@ def assign_clusters(labels_k, norm, marker_sets, stats):
             vals = [z[g][m].mean() for g in marker_sets[t] if g in z]
             sc[t] = float(np.mean(vals)) if vals else -np.inf
         best = max(sc, key=sc.get)
+        score = sc[best]
+        # 마커 점수가 공유 기준(MIN_SCORE)에 못 미치는 군집은 억지로 이름 붙이지 않는다.
+        if score < MIN_SCORE:
+            best = "unassigned"
         out[m] = best
-        per_cluster[int(c)] = (best, sc[best], int(m.sum()))
+        per_cluster[int(c)] = (best, score, int(m.sum()))
     found = sum(1 for t in types if any(g in z for g in marker_sets[t]))
     return out, per_cluster, found, len(types)
 
@@ -204,20 +208,21 @@ def main():
             cls[key] = pd.Series([cls_of.get(x, "unassigned") for x in lab]
                                  ).value_counts(normalize=True)
             qc[key] = {"cells_total": int(len(totals)), "cells_qc": int(ok.sum()),
+                       "unassigned_frac": round(float((lab == "unassigned").mean()), 3),
                        "n_hvg": len(hvg_names), "k": k,
                        "n_types_used": len({v[0] for v in per_c.values()}),
                        "celltypes_with_markers": f"{found}/{ntypes}"}
             print(f"  {ds} {sample:30} ({species:5}) 세포 {int(ok.sum()):5} "
                   f"HVG {len(hvg_names):4} k={k:2} 유형 {len({v[0] for v in per_c.values()})}")
 
-        for species in {sp for sp, _ in comp}:
-            sub = {s: v for (sp, s), v in cls.items() if sp == species}
-            df = pd.DataFrame(sub).fillna(0.0).T.sort_index()
-            df.index.name = "sample"
-            fp = dest / f"{ds}_{species}_class.csv"
-            df.to_csv(fp)
-            print(f"  -> {fp}")
-        pd.DataFrame(qc).T.to_csv(dest / f"{ds}_hvg_qc.csv")
+        for species in sorted({k[0] for k in comp}):
+            sel = {k[1]: v for k, v in comp.items() if k[0] == species}
+            selc = {k[1]: v for k, v in cls.items() if k[0] == species}
+            selq = {k[1]: v for k, v in qc.items() if k[0] == species}
+            pd.DataFrame(sel).fillna(0).to_csv(dest / f"{ds}_{species}_composition.csv")
+            pd.DataFrame(selc).fillna(0).to_csv(dest / f"{ds}_{species}_class.csv")
+            pd.DataFrame(selq).T.to_csv(dest / f"{ds}_{species}_annotation_qc.csv")
+            print(f"{ds}/{species}: 샘플 {len(sel)}개 -> _composition.csv · _class.csv · _annotation_qc.csv")
     return 0
 
 
