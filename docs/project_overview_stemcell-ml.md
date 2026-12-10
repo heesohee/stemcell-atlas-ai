@@ -82,7 +82,7 @@ S7(미분화 세포 탐지)은 세포치료 품질관리와 직결된다 — 잔
 **접은 것**: bulk 디컨볼루션으로 조성을 추정하는 길(F2). 추정 오차가 재려는 변화량보다
 2.4배 커서 "대조군과 같다고 찍기"를 못 이겼다 → [`src/singlecell/README.md`](src/singlecell/README.md)
 
-자세한 설계는 [`docs/design.md`](docs/design.md),
+자세한 설계는 [`docs/design.md`](design.md),
 한 장 요약은 같은 폴더의 PDF.
 
 ---
