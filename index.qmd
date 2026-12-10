@@ -1,0 +1,80 @@
+---
+title: "StemCell Atlas AI"
+subtitle: "줄기세포 전사체 분석과 세포 운명 예측"
+toc: false
+---
+
+::: {.hero}
+배양접시에서 만든 세포는 몸속의 세포와 얼마나 다른가. 그리고 그 거리를
+**배지에 넣은 분자들**로 설명할 수 있는가. 이 저장소는 그 질문에 답을 만드는 쪽이다.
+:::
+
+## 지금 어디까지 왔나
+
+| 단계 | 상태 |
+|---|---|
+| 데이터 카탈로그 108건 수집 | **섰다** |
+| 배양 조건 → 경로 좌표 (사람 64조건 × 16축) | **섰다** |
+| 생체 참조 (CELLxGENE Census, 4개 장기) | **섰다** |
+| 전제 검증 P1·P2·P3 | **통과** |
+| 기준선 B0~B2 · 모델 M · LOMO 반증 시험 | 아직 |
+| 세포 조성 라벨 (AI-01) | 막혀 있다 |
+
+가장 최근 결과는 [배양–생체 거리 사전 등록](docs/analysis/invivo_distance_prereg.md)의
+부록 B에 있다. 기준을 **돌리기 전에** 고정해 두고, 결과를 보고 고치지 않는다.
+
+## 바로 볼 만한 문서
+
+::: {.course-grid}
+::: {.course-card}
+[📋]{.emoji}
+
+### [배양–생체 거리 사전 등록](docs/analysis/invivo_distance_prereg.md)
+
+연구 질문, 지표, 기준선, 성공·실패 조건, 그리고 전제 검증 결과.
+
+[최신]{.tag .live}
+:::
+
+::: {.course-card}
+[🔢]{.emoji}
+
+### [Census 장기별 줄기세포 실측](docs/analysis/census_stem_census.md)
+
+어느 장기에 줄기세포 데이터가 실제로 있는지 세어 본 기록.
+
+[최신]{.tag .live}
+:::
+
+::: {.course-card}
+[🧭]{.emoji}
+
+### [연구 설계](docs/design.md)
+
+Research Question, 상업적 확장 사다리, 반증 조건.
+
+[원문]{.tag .live}
+:::
+
+::: {.course-card}
+[🧪]{.emoji}
+
+### [T00 기준선](experiments/T00_baseline/README.md)
+
+모델을 올리기 전에 넘어야 할 바닥 4종.
+
+[진행 중]{.tag .live}
+:::
+:::
+
+## 원칙
+
+- 실제 연구 결과와 예시용 합성 데이터를 섞지 않는다.
+- 검증하지 않은 데이터셋·성능 수치·생물학적 근거를 지어내지 않는다.
+- 막힌 것은 막혔다고 적는다. 실패도 결과로 남긴다.
+
+## 세 저장소
+
+[ecosystem](https://heesohee.github.io/stemcell-atlas-ecosystem/)이 규칙을 정하고,
+**ai**(여기)가 답을 만들고,
+[explorer](https://heesohee.github.io/stemcell-atlas-explorer/)가 보여준다.

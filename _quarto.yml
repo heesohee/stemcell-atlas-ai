@@ -1,0 +1,160 @@
+# 사이트 전체 설정. main 에 push 하면 .github/workflows/publish.yml 이 이 파일을 읽어
+# _site/ 를 만들고 GitHub Pages 에 올린다. 문서는 전부 저장소의 .md 원문 그대로 쓴다.
+# results/ 는 .gitignore 대상이라 사이트에도 올라가지 않는다. 결과 수치는 docs/analysis/ 의
+# 기록 문서 안에 적어 둔다.
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - README.md
+    - docs/*.md
+    - docs/**/*.md
+    - experiments/**/*.md
+    # Quarto 는 하위 폴더의 README.md 를 기본으로 건너뛴다. 링크가 걸려 있으므로 따로 적는다.
+    - docs/README.md
+    - experiments/README.md
+    - experiments/T00_baseline/README.md
+    - data/manifests/README.md
+    - data/metadata/README.md
+    - knowledge_base/README.md
+    - models/README.md
+    - notebooks/README.md
+    - reports/README.md
+    - schemas/README.md
+    - src/harmonization/README.md
+    - src/knowledge/README.md
+    - src/trajectory/README.md
+    - src/visualization/README.md
+    - tests/README.md
+    - workflows/README.md
+  resources:
+    - "docs/*.html"
+    - "docs/*.pdf"
+
+lang: ko
+
+website:
+  title: "StemCell Atlas AI"
+  description: "줄기세포 전사체 분석과 세포 운명 예측 — 설계 · 파이프라인 · 분석 기록"
+  site-url: https://heesohee.github.io/stemcell-atlas-ai/
+  repo-url: https://github.com/heesohee/stemcell-atlas-ai
+  page-navigation: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - text: 홈
+        href: index.qmd
+      - text: 연구 설계
+        href: docs/design.md
+      - text: 파이프라인
+        href: docs/pipeline/ingestion.md
+      - text: 분석 기록
+        href: docs/analysis/invivo_distance_prereg.md
+      - text: 실험
+        href: experiments/README.md
+    right:
+      - text: ecosystem
+        href: https://heesohee.github.io/stemcell-atlas-ecosystem/
+      - text: explorer
+        href: https://heesohee.github.io/stemcell-atlas-explorer/
+      - icon: github
+        href: https://github.com/heesohee/stemcell-atlas-ai
+        aria-label: GitHub
+  sidebar:
+    style: floating
+    collapse-level: 2
+    contents:
+      - text: 저장소 개요
+        href: README.md
+      - text: 문서 안내
+        href: docs/README.md
+      - section: 연구
+        contents:
+          - text: 연구 설계
+            href: docs/design.md
+          - text: 연구 개요
+            href: docs/research_overview.md
+          - text: 이전 stemcell-ml 개요
+            href: docs/project_overview_stemcell-ml.md
+      - section: 분석 기록
+        contents:
+          - text: 배양–생체 거리 사전 등록
+            href: docs/analysis/invivo_distance_prereg.md
+          - text: Census 장기별 줄기세포 실측
+            href: docs/analysis/census_stem_census.md
+          - text: 주석 판정 기준
+            href: docs/analysis/annotation_criteria.md
+          - text: EDA
+            href: docs/analysis/eda.md
+          - text: DEG
+            href: docs/analysis/deg.md
+          - text: 디컨볼루션
+            href: docs/analysis/decon.md
+      - section: 파이프라인
+        contents:
+          - text: 데이터 발굴
+            href: docs/pipeline/ingestion.md
+          - text: 메타데이터 · 대시보드
+            href: docs/pipeline/dashboard.md
+          - text: 전사체
+            href: docs/pipeline/transcriptomics.md
+          - text: 경로 통합
+            href: docs/pipeline/integration.md
+          - text: 시그니처
+            href: docs/pipeline/signatures.md
+          - text: 머신러닝
+            href: docs/pipeline/machine_learning.md
+          - text: 모델 해석
+            href: docs/pipeline/model_interpretation.md
+          - text: 연구 포털
+            href: docs/pipeline/research_portal.md
+      - section: 실험
+        contents:
+          - text: 실험 안내
+            href: experiments/README.md
+          - text: T00 기준선
+            href: experiments/T00_baseline/README.md
+      - section: 구성 요소
+        contents:
+          - text: Knowledge Base
+            href: knowledge_base/README.md
+          - text: 데이터 매니페스트
+            href: data/manifests/README.md
+          - text: 데이터 메타데이터
+            href: data/metadata/README.md
+          - text: 스키마
+            href: schemas/README.md
+          - text: 모델
+            href: models/README.md
+          - text: 노트북
+            href: notebooks/README.md
+          - text: 리포트
+            href: reports/README.md
+          - text: 워크플로
+            href: workflows/README.md
+          - text: 테스트
+            href: tests/README.md
+  page-footer:
+    center: "StemCell Atlas AI · 문서는 저장소의 LICENSE 를 따른다"
+
+format:
+  html:
+    theme:
+      dark: [darkly, styles/dark.scss]
+      light: [cosmo, styles/light.scss]
+    css: styles/site.css
+    include-in-header: styles/fonts.html
+    include-after-body: styles/mermaid.html
+    toc: true
+    toc-title: 이 페이지에서
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    highlight-style: github
+    smooth-scroll: true
+    mermaid:
+      theme: neutral
