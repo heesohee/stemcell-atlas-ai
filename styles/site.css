@@ -95,7 +95,7 @@ main.content hr { border: 0; border-top: 1px solid var(--note-rule); margin: 2.6
 
 /* ---------- 바깥 틀 ---------- */
 .navbar { border-bottom: 1px solid var(--note-rule); }
-.navbar-brand { font-family: Cambria, "Bookman Old Style", Georgia, serif; font-weight: 700; }
+.navbar-brand { font-weight: 700; }
 
 #quarto-sidebar, #quarto-margin-sidebar { font-size: .875rem; }
 #quarto-sidebar { border-right: 1px solid var(--note-rule); }
@@ -139,7 +139,7 @@ main.content hr { border: 0; border-top: 1px solid var(--note-rule); margin: 2.6
   content: counter(step); position: absolute; left: 0; top: .2rem;
   width: 1.55rem; height: 1.55rem; border-radius: 50%;
   border: 1px solid var(--bs-primary); color: var(--bs-primary);
-  font-family: Cambria, Georgia, serif; font-size: .82rem; font-weight: 700;
+  font-size: .82rem; font-weight: 700;
   display: flex; align-items: center; justify-content: center;
 }
 
@@ -189,7 +189,6 @@ main.content > section:first-of-type > blockquote:first-of-type p:first-child {
 /* 요약 첫 줄의 굵은 숫자를 키운다 */
 main.content > blockquote:first-of-type p:first-child strong,
 main.content > section:first-of-type > blockquote:first-of-type p:first-child strong {
-  font-family: Cambria, "Bookman Old Style", Georgia, serif;
   font-size: 1.25em; color: var(--bs-primary); font-weight: 700;
 }
 main.content > blockquote:first-of-type p:last-child,

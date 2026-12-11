@@ -1,7 +1,6 @@
 /*-- scss:defaults --*/
 // 밝은 화면과 같은 구조. 바탕만 눈이 편한 짙은 잉크색으로.
 $font-family-sans-serif: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-$font-family-serif:      Cambria, "Bookman Old Style", "Noto Serif KR", Georgia, serif;
 $font-family-monospace:  "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
 
 $body-bg:     #16191B;
@@ -18,4 +17,3 @@ $font-size-root: 16px;
 $line-height-base: 1.8;
 
 /*-- scss:rules --*/
-h1, h2, h3, h4 { font-family: #{$font-family-serif}; }
