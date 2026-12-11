@@ -1,5 +1,10 @@
 # stemcell-ml research — 탐색 분석
 
+> 진행 트랙 **F** · 연구 **5**개 · 조건 **86**개(사람 68)
+>
+> 당초 계획은 bulk 로 조성을 추정하고 짝 scRNA 로 검증하는 것이었다. 디컨볼루션이
+> 기준선을 못 이겨, **bulk 는 조건 반응 시그니처에 쓰고 조성 라벨은 scRNA 에서 직접** 센다.
+
 트랙 설계는 [docs/design.md](../docs/design.md), 데이터 목록은 [data/metadata/](../data/metadata/README.md).
 처음 보는 사람용 한 장 요약: `docs/줄기세포ML_쉽게보기_내부용_261130_v0.1.pdf` ([만드는 법](../docs/README.md)).
 지금 진행: **트랙 F — 배양 조건(성장인자) → 오가노이드 세포 구성**.

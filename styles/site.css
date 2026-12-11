@@ -162,3 +162,58 @@ main.content figcaption, main.content .figure-caption {
   margin-top: .7rem; font-size: .85rem; line-height: 1.7;
   color: var(--note-muted); text-align: left;
 }
+
+/* ============================================================
+   요약 상자와 접기
+   문서 원문은 GitHub 에서도 그대로 읽혀야 하므로 Quarto 전용 ::: 문법을 쓰지
+   않는다. 맨 위 인용문 하나를 요약 상자로, <details> 를 접는 칸으로 꾸민다.
+   ============================================================ */
+
+/* 문서 첫 인용문 = 한눈에 보기 상자 */
+/* Quarto 가 h1 아래를 <section> 으로 감싸므로 두 경우를 모두 잡는다. */
+main.content > blockquote:first-of-type,
+main.content > section:first-of-type > blockquote:first-of-type {
+  background: var(--note-faint);
+  border: 1px solid var(--note-rule);
+  border-left: 3px solid var(--bs-primary);
+  border-radius: .5rem;
+  padding: 1.1rem 1.3rem;
+  margin: 0 0 2.2rem;
+  color: var(--bs-body-color);
+  font-size: .97rem;
+}
+main.content > blockquote:first-of-type p:first-child,
+main.content > section:first-of-type > blockquote:first-of-type p:first-child {
+  font-size: 1.12rem; line-height: 1.6; margin-bottom: .6rem;
+}
+/* 요약 첫 줄의 굵은 숫자를 키운다 */
+main.content > blockquote:first-of-type p:first-child strong,
+main.content > section:first-of-type > blockquote:first-of-type p:first-child strong {
+  font-family: Cambria, "Bookman Old Style", Georgia, serif;
+  font-size: 1.25em; color: var(--bs-primary); font-weight: 700;
+}
+main.content > blockquote:first-of-type p:last-child,
+main.content > section:first-of-type > blockquote:first-of-type p:last-child {
+  margin-bottom: 0; color: var(--note-muted); font-size: .93rem;
+}
+
+/* 접는 칸 */
+main.content details {
+  border: 1px solid var(--note-rule); border-radius: .45rem;
+  padding: 0 1rem; margin: 1.4rem 0;
+}
+main.content details[open] { padding-bottom: .6rem; }
+main.content details > summary {
+  cursor: pointer; padding: .7rem 0; font-weight: 600; font-size: .95rem;
+  list-style: none; color: var(--bs-body-color);
+}
+main.content details > summary::-webkit-details-marker { display: none; }
+main.content details > summary::before {
+  content: "▸"; display: inline-block; width: 1.2em;
+  color: var(--bs-primary); transition: transform .15s ease;
+}
+main.content details[open] > summary::before { content: "▾"; }
+main.content details > summary:hover { color: var(--bs-primary); }
+main.content details > *:not(summary):first-of-type { margin-top: .2rem; }
+main.content details h2 { font-size: 1.1rem; border: 0; margin-top: 1.2rem; }
+main.content details h3 { font-size: 1rem; }

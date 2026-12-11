@@ -1,6 +1,8 @@
 # StemCell Atlas AI
 
 > 연구 · 분석 엔진 — **From Transcriptomes to Cell Fate.**
+>
+> 데이터셋 **108**건 · 조성 라벨 **4연구 54조건** · 전제 검증 **3/3 통과** · 학습된 모델 **없음**
 
 줄기세포 공개 데이터를 표준화하고, Bulk RNA-seq 과 scRNA-seq 을 분석하고,
 분화 상태를 예측하고, 그 결과를 계약에 맞는 산출물로 내보낸다.

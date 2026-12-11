@@ -3,6 +3,12 @@
 실행: `STEMCELL_ROOT=$PWD Rscript src/bulk/run_deg.R` → `python3 src/bulk/check_markers.py`
 산출물 `results/deg/` (git 제외)
 
+> 표적 검증 **통과** · EDA 결론 **1건 뒤집힘** · STO-01 p값 **못 믿음**
+>
+> 알려진 경로 표적이 기대 방향으로 움직였다 — 파이프라인이 맞게 돌았다는 뜻이다.
+> 데이터가 큐레이션을 고친 사례(NRC 조건)도 나왔다. 다만 STO-01 은 반복이 없어
+> p값을 결론에 쓰지 않는다.
+
 각 처리군을 그 데이터셋의 대조군과 비교(limma). 단위에 따라 방법을 나눴다.
 - **raw count** (LIV-01): edgeR TMM + limma-voom, 세포주(donor)를 블록으로
 - **FPKM** (STO-01): log2(x+1) → **분위수 정규화** → limma `trend=TRUE`

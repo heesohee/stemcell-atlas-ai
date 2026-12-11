@@ -2,6 +2,11 @@
 
 작성: 2026-11-30 · 상태: 설계 단계 (데이터는 아직 내려받지 않음)
 
+> 트랙 **4**개(A·B·C·F) · 중점 조직 **4**곳 · 데이터셋 **108**건
+>
+> 연구 질문을 "예측 잘 되나요"에서 **반증 가능한 한 문장**으로 좁히는 문서다.
+> 지금 진행 중인 것은 트랙 F(배양 조건 → 세포 구성) 하나이고, 나머지는 설계만 되어 있다.
+
 - 데이터 카탈로그: [data/metadata/datasets.csv](../data/metadata/datasets.csv) (조직 × 줄기세포 출처, accession과 검증 여부 포함)
 - 다운로드 스크립트: [src/ingestion/fetch.sh](https://github.com/heesohee/stemcell-atlas-ai/blob/main/src/ingestion/fetch.sh) (실행 전 용량 확인 필요)
 
