@@ -16,4 +16,4 @@
 - **외부 검증셋은 잠가 둔다.** Trial 단계에서 쓰지 않는다. 한 번 쓰면 더는 외부가 아니다.
 - 예측에 쓰인 유전자를 **치료 표적이라고 부르지 않는다.**
   `예측 특징 ≠ 바이오마커 ≠ 질환 원인 ≠ 치료 표적`
-- 해석은 결과와 분리해 적는다 — `Evidence → Interpretation → Limitation → Hypothesis`.
+- 해석은 결과와 분리해 적는다: `Evidence → Interpretation → Limitation → Hypothesis`.

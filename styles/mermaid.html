@@ -11,3 +11,25 @@
     await mermaid.run({ nodes: blocks });
   }
 </script>
+
+<!-- <img> 로 넣은 SVG 는 바깥의 글자색을 물려받지 못한다. 안에 쓴 currentColor 가
+     검정으로 굳어, 어두운 배경에서는 축 이름과 숫자가 보이지 않는다.
+     그래서 문서 안의 SVG 그림을 받아와 그 자리에 직접 펼친다. 그러면 화면 테마를
+     그대로 따라간다. 문서 원문은 ![](...svg) 그대로라 GitHub 에서도 멀쩡하다. -->
+<script type="module">
+  for (const img of document.querySelectorAll('main.content img[src$=".svg"]')) {
+    try {
+      const res = await fetch(img.src);
+      if (!res.ok) continue;
+      const svg = new DOMParser()
+        .parseFromString(await res.text(), 'image/svg+xml')
+        .querySelector('svg');
+      if (!svg) continue;
+      svg.style.maxWidth = '100%';
+      svg.style.height = 'auto';
+      svg.setAttribute('role', 'img');
+      if (img.alt) svg.setAttribute('aria-label', img.alt);
+      img.replaceWith(svg);
+    } catch (e) { /* 실패하면 <img> 그대로 둔다 */ }
+  }
+</script>

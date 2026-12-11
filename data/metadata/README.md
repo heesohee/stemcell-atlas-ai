@@ -5,14 +5,14 @@
 | 파일 | 내용 |
 |---|---|
 | `datasets.csv` | 데이터셋 목록 (조직 × 줄기세포 출처) |
-| `media.csv` | **배지별 성분** — 논문 Methods · 표 · 그림에서 옮긴 사실만 |
+| `media.csv` | **배지별 성분**: 논문 Methods · 표 · 그림에서 옮긴 사실만 |
 | `pathway_map.csv` | **성분 → 신호 경로 · 방향**(+1 활성 / −1 억제). 연구가 달라도 공용 |
 | `conditions.csv` | 샘플 → 배지 · 배양 일수 |
 | `celltype_map.csv` | **조직별 세포 유형 → 마커 + 추상 class** |
 
 ## 세포 유형 어휘 (celltype_map.csv)
 
-조직마다 세포 이름이 다르다 — 위는 pit/chief/parietal, 폐는 AT1/AT2/basal, 심장은 심근/내피.
+조직마다 세포 이름이 다르다: 위는 pit/chief/parietal, 폐는 AT1/AT2/basal, 심장은 심근/내피.
 그대로는 한 모델에 못 넣으므로 **추상 class** 로 한 번 더 묶는다.
 
 | class | 뜻 | 예 |
@@ -24,7 +24,7 @@
 
 class 비율은 조직이 달라도 비교되므로 **"얼마나 분화했나"를 조직을 가로질러** 볼 수 있다.
 이것이 처음 목표("어디로, 얼마나 잘 분화할지")의 "얼마나"에 해당한다. "어디로"는 조직 안의 계통 비율로 본다.
-이 파일 하나가 주석(마커)과 추상화(class)를 둘 다 몬다 — `src/singlecell/build_reference.py`.
+이 파일 하나가 주석(마커)과 추상화(class)를 둘 다 몬다: `src/singlecell/build_reference.py`.
 
 경로 delta는 **적지 않고 유도한다**: `media.csv` + `pathway_map.csv` → `src/pathway/build_pathway.py`.
 경로 상태 = 그 배지에 든 성분 효과의 합, delta = 조건 상태 − 그 연구 대조군 상태.
@@ -89,5 +89,5 @@ class 비율은 조직이 달라도 비교되므로 **"얼마나 분화했나"�
 - **폐 ASC는 AT2(폐포) 쪽만 있다.** 기도 기저세포 오가노이드(Sachs 2019 등)는 accession을 확인하지 못해 뺐다.
 - **골격근 ASC(위성세포)는 성장인자를 바꾼 데이터가 없다.** SKM-06은 2D 확장 vs 3D vs 손상, SKM-09는 생체 내 재생 시계열.
 - 많은 연구가 성장인자 하나가 아니라 **배지 이름 · 배양 형식 · 시간**을 바꾼다. 조건을 성장인자 벡터로 바꾸는 큐레이션(배지 이름 → 구성 성분)이 필요하다.
-- **조직을 가로지르는 공통 축은 Wnt**다 — 간 · 위 · 장의 Wnt/R-spondin 제거, 심장 · 골격근 · 폐의 CHIR(Wnt 활성) 용량, 연골의 C59(Wnt 억제).
+- **조직을 가로지르는 공통 축은 Wnt**다: 간 · 위 · 장의 Wnt/R-spondin 제거, 심장 · 골격근 · 폐의 CHIR(Wnt 활성) 용량, 연골의 C59(Wnt 억제).
 - 확인이 덜 된 것: SKM-02의 프로토콜 3종 대응(시료 이름으로 추정), SKM-04 · SKM-06은 연결된 논문 없음(GEO만), LIV-07은 논문의 mitogen 스크린이 GEO에 없음, HRT-18 · LUN-19는 GEO/ArrayExpress가 아닌 ENA · CELLxGENE.

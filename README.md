@@ -1,6 +1,6 @@
 # StemCell Atlas AI
 
-> 연구 · 분석 엔진 — **From Transcriptomes to Cell Fate.**
+> 연구 · 분석 엔진: **From Transcriptomes to Cell Fate.**
 >
 > 데이터셋 **108**건 · 조성 라벨 **4연구 54조건** · 전제 검증 **3/3 통과** · 학습된 모델 **없음**
 
@@ -42,11 +42,11 @@
 | 내려받아 분석 중 | 7개 |
 | 조건 큐레이션 | 5개 데이터셋 · 86 샘플 |
 | 조성 라벨 | **4개 연구 · 54조건** (위 · 폐 · 심장) |
-| 경로 특징 | 23개 — 54조건 전부 구분됨 (축퇴 0쌍) |
+| 경로 특징 | 23개: 54조건 전부 구분됨 (축퇴 0쌍) |
 | Bulk DEG | limma-voom / 분위수정규화 |
 | 기준선 | T00 측정 완료 |
 | **학습된 모델** | **없음** |
-| **Knowledge Base** | **없음** — 마커 · 경로 매핑 CSV 2개뿐 |
+| **Knowledge Base** | **없음**: 마커 · 경로 매핑 CSV 2개뿐 |
 
 ### 기준선 (사전 등록, 2026-12-09 재현)
 
@@ -57,7 +57,7 @@
 | composition LUN | 0.1075 | 0.0914 |
 | composition HRT | 0.1224 | 0.1040 |
 
-> ⚠ **T01 보류.** scRNA 주석이 포화돼 있다 — 생쥐 EB 조건에서 pit 0.996, unassigned 1.5%
+> ⚠ **T01 보류.** scRNA 주석이 포화돼 있다: 생쥐 EB 조건에서 pit 0.996, unassigned 1.5%
 > (사람은 13.1%). `MIN_SCORE = 0.0` 탓에 최고 z-점수가 0만 넘으면 무조건 배정된다.
 > **0.996 은 생물학이 아니라 argmax 포화다.** 이 라벨로 학습하면 "분화 = pit" 을 외운다.
 > 경위와 해결 계획: [experiments/T00_baseline/README.md](experiments/T00_baseline/README.md)
@@ -94,7 +94,7 @@ stemcell-atlas-ai/
 │
 ├── experiments/              # Trial 하나당 폴더 하나 (사전 등록)
 ├── results/                  # 모든 산출물, Git 제외
-├── dashboard/                # 내부 검증용 FastAPI — 배포하지 않는다
+├── dashboard/                # 내부 검증용 FastAPI: 배포하지 않는다
 └── docs/                     # 단계별 설명 · 분석 기록
 ```
 
@@ -105,7 +105,7 @@ stemcell-atlas-ai/
 
 | | Git | 다시 만들 수 있나 |
 |---|---|---|
-| `data/metadata/` · `knowledge_base/` | ✅ | **아니오 — 사람이 만든다** |
+| `data/metadata/` · `knowledge_base/` | ✅ | **아니오: 사람이 만든다** |
 | `data/raw` · `data/processed` · `results/` | ❌ | 예 |
 | `experiments/*/results/` | ✅ | 예 (하지만 기록으로 남긴다) |
 
@@ -122,7 +122,7 @@ bash workflows/run_all.sh decon
 ```
 
 **보고할 수치는 `all` 을 한 번 돌린 직후의 것만 쓴다.** 단계를 건너뛰면 오래된 중간 산출물을
-읽을 수 있다 — 2026-12-09 에 실제로 겪었고, 기준선이 조용히 달라져 있었다.
+읽을 수 있다: 2026-12-09 에 실제로 겪었고, 기준선이 조용히 달라져 있었다.
 
 내부 대시보드:
 
@@ -142,13 +142,13 @@ delta      = 조건의 상태 − 그 연구 대조군의 상태
 ```
 
 `media.csv`(성분) + `pathway_map.csv`(성분→경로·부호)에서 **계산한다.**
-부호는 분자의 존재가 아니라 **경로 활성**을 뜻한다 — Noggin 을 빼면 `d_bmp +1` 이다.
+부호는 분자의 존재가 아니라 **경로 활성**을 뜻한다: Noggin 을 빼면 `d_bmp +1` 이다.
 
 손으로 적었을 때 배지 두 개가 같은 벡터로 뭉개지고 부호가 뒤집히는 일이 있었다.
 
 ### 추상 class 축
 
-조직마다 세포 유형 이름이 다르므로 그 위에 한 겹을 둔다 —
+조직마다 세포 유형 이름이 다르므로 그 위에 한 겹을 둔다:
 `stem_progenitor` · `proliferating` · `transitional` · `differentiated`.
 **조직을 가로질러 비교 가능한 유일한 목표 변수다.**
 

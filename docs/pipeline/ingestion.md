@@ -36,7 +36,7 @@ bash src/ingestion/fetch.sh f_bulk f_sc
 ```
 
 **큰 파일은 반드시 `--size` 로 용량을 먼저 본다.** 예: ArrayExpress E-MTAB-15667(BRN-05)은
-공개 파일이 Seurat `.rds` 3개 약 18GB 다 — 현재 `.input` 전체(633MB)의 28배.
+공개 파일이 Seurat `.rds` 3개 약 18GB 다: 현재 `.input` 전체(633MB)의 28배.
 
 ## 원칙
 

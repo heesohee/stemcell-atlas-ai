@@ -18,7 +18,7 @@ main.content { max-width: var(--note-measure); }
 main.content > * { max-width: 100%; }
 main.content p { margin-bottom: 1.15rem; }
 
-/* 제목 — 세리프, 위 여백을 넉넉히 둬서 글의 단락이 눈에 보이게 */
+/* 제목: 위 여백을 넉넉히 둬서 글의 단락이 눈에 보이게 */
 main.content h1, main.content h2,
 main.content h3, main.content h4 { letter-spacing: -0.01em; line-height: 1.35; }
 main.content h2 {
@@ -38,7 +38,7 @@ main.content h4 { font-size: 1.04rem; margin-top: 1.8rem; }
 #title-block-header { margin-bottom: 2.2rem; padding-bottom: 1.2rem;
   border-bottom: 1px solid var(--note-rule); }
 
-/* ---------- 표 — 가로줄만 ---------- */
+/* ---------- 표: 가로줄만 ---------- */
 main.content table { width: 100%; margin: 1.6rem 0; font-size: .94rem; }
 main.content table :is(th, td) {
   border: 0; border-bottom: 1px solid var(--note-rule);
@@ -80,7 +80,7 @@ main.content :is(ul, ol) { padding-left: 1.3rem; }
 main.content li { margin-bottom: .4rem; }
 main.content li > :is(ul, ol) { margin-top: .4rem; }
 
-/* ---------- 링크 — 본문에서만 밑줄 ---------- */
+/* ---------- 링크: 본문에서만 밑줄 ---------- */
 main.content p a, main.content li a, main.content td a {
   text-underline-offset: .18em;
   text-decoration-thickness: 1px;
@@ -216,3 +216,8 @@ main.content details > summary:hover { color: var(--bs-primary); }
 main.content details > *:not(summary):first-of-type { margin-top: .2rem; }
 main.content details h2 { font-size: 1.1rem; border: 0; margin-top: 1.2rem; }
 main.content details h3 { font-size: 1rem; }
+
+/* 메뉴 첫 단계는 굵게: 구역 제목과 최상위 문서 */
+#quarto-sidebar .sidebar-menu-container > ul > li.sidebar-item > .sidebar-item-container .menu-text {
+  font-weight: 700;
+}
