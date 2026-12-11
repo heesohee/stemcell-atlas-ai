@@ -1,9 +1,9 @@
 # stemcell-ml research — 탐색 분석
 
-트랙 설계는 [docs/design.md](../docs/design.md), 데이터 목록은 [catalog/](../catalog/).
+트랙 설계는 [docs/design.md](../docs/design.md), 데이터 목록은 [data/metadata/](../data/metadata/README.md).
 처음 보는 사람용 한 장 요약: `docs/줄기세포ML_쉽게보기_내부용_261130_v0.1.pdf` ([만드는 법](../docs/README.md)).
 지금 진행: **트랙 F — 배양 조건(성장인자) → 오가노이드 세포 구성**.
-당초 계획은 'bulk로 조성을 추정하고 짝 scRNA로 검증'이었으나, [디컨볼루션이 기준선을 못 이겨](analysis/decon/README.md)
+당초 계획은 'bulk로 조성을 추정하고 짝 scRNA로 검증'이었으나, [디컨볼루션이 기준선을 못 이겨](analysis/decon.md)
 **bulk는 조건 반응 시그니처에, 조성 라벨은 scRNA에서 직접** 가져오는 쪽으로 바꿨다.
 
 `main/`은 아직 없다. research에서 방법이 가다듬어지면 그때 만든다.
@@ -47,10 +47,10 @@ CHIR가 들었다고 Wnt +1로 적은 것이 반대였다. 둘 다 **기본 배�
 | 트랙 F 데이터 내려받기 (LIV-01 · LIV-03 · STO-01 · STO-02 · LUN-06, 150MB) | 완료 2026-11-30 |
 | 조건 큐레이션 (LIV-01 11 · STO-01 26 샘플) | 완료 2026-11-30 |
 | 발현행렬 (LIV-01 · STO-01 생쥐/사람 3개, 37 샘플) | 완료 2026-11-30 |
-| EDA · 경로 인코딩 검증 → [dataset/eda/README.md](dataset/eda/README.md) | 완료 2026-11-30 |
-| 조건별 DEG (limma, 15개 대조) → [analysis/deg/README.md](analysis/deg/README.md) | 완료 2026-11-30 |
-| 디컨볼루션 (STO-02 scRNA → STO-01 bulk) → [analysis/decon/README.md](analysis/decon/README.md) | 완료 2026-11-30 — **실패**(기준선 미달), 설계 수정 |
-| **T00 기준선 사전 등록 · 측정** → [improve/T00_baseline/](improve/T00_baseline/) | 완료 2026-11-30 — T00 MAE **0.0568**, 하한 0.0100, 성공선 0.0483 |
+| EDA · 경로 인코딩 검증 → [docs/analysis/eda.md](analysis/eda.md) | 완료 2026-11-30 |
+| 조건별 DEG (limma, 15개 대조) → [docs/analysis/deg.md](analysis/deg.md) | 완료 2026-11-30 |
+| 디컨볼루션 (STO-02 scRNA → STO-01 bulk) → [docs/analysis/decon.md](analysis/decon.md) | 완료 2026-11-30 — **실패**(기준선 미달), 설계 수정 |
+| **T00 기준선 사전 등록 · 측정** → [experiments/T00_baseline/](../experiments/T00_baseline/README.md) | 완료 2026-11-30 — T00 MAE **0.0568**, 하한 0.0100, 성공선 0.0483 |
 | MLflow 로 결과 관리 → `tracking/log_mlflow.py` | 완료 2026-11-30 — 실험 3개(01-baseline · 02-improve · 03-pipeline) |
 | **경로 인코딩 재구축** (논문 성분표 → delta 유도) | 완료 2026-11-30 — 축퇴 2쌍 → **0쌍**, 하한 0.0100 → **0.0000** |
 | 전처리 — 세포 유형 어휘 · 추상 class 타겟 · 배양 일수 특징 | 완료 2026-11-30 |

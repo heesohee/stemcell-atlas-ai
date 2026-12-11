@@ -3,7 +3,7 @@
 작성: 2026-11-30 · 상태: 설계 단계 (데이터는 아직 내려받지 않음)
 
 - 데이터 카탈로그: [data/metadata/datasets.csv](../data/metadata/datasets.csv) (조직 × 줄기세포 출처, accession과 검증 여부 포함)
-- 다운로드 스크립트: [main/data/fetch_core.sh](../main/data/fetch_core.sh) (실행 전 용량 확인 필요)
+- 다운로드 스크립트: [src/ingestion/fetch.sh](https://github.com/heesohee/stemcell-atlas-ai/blob/main/src/ingestion/fetch.sh) (실행 전 용량 확인 필요)
 
 ---
 
@@ -145,7 +145,7 @@ LOMO 성능이 **같은 분자 홀드아웃 대비 크게 떨어지면** 경로 
 이 인자를 빼거나 다른 인자(BMP4 등)를 넣으면 줄기세포 유지와 분화 방향이 바뀝니다.
 여기서 "배양 조건 → 어떤 세포가 얼마나 생기나"를 예측합니다.
 
-**중점 조직: 폐 · 간 · 심장 · 골격(근육 · 뼈/연골).** 조직별 먼저 볼 데이터와 빈 곳은 [catalog/README.md](../catalog/README.md).
+**중점 조직: 폐 · 간 · 심장 · 골격(근육 · 뼈/연골).** 조직별 먼저 볼 데이터와 빈 곳은 [data/metadata/README.md](../data/metadata/README.md).
 아래 위 · 간모세포 데이터(STO · LIV-01)는 파이프라인을 처음 만드는 용도로 유지한다.
 
 ### 왜 bulk를 먼저 하나

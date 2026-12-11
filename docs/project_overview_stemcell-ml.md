@@ -1,4 +1,4 @@
-> 이 문서는 `stemcell-ml` 시절의 개요다. 현재 저장소 전체 설명은 루트 [README.md](../../README.md) 를 본다.
+> 이 문서는 `stemcell-ml` 시절의 개요다. 현재 저장소 전체 설명은 루트 [README.md](../README.md) 를 본다.
 
 # Transcriptomic Landscape and Machine Learning-Based Prediction of Stem Cell Differentiation
 
@@ -34,13 +34,13 @@
 
 | 폴더 | 하는 일 | 주요 파일 |
 |---|---|---|
-| [`src/ingestion/`](src/ingestion/) | 데이터 찾기·accession 검증·내려받기 | `verify.py` · `fetch.sh` |
-| [`dashboard/`](dashboard/) | 카탈로그(SSOT) · 큐레이션 · EDA · 대시보드 | `catalog/*.csv` · `app/` · `eda/` |
-| [`src/bulk/`](src/bulk/) | DEG · scRNA 주석 · 디컨볼루션 | `deg/` · `decon/` |
-| [`src/pathway/`](src/pathway/) | 경로 좌표 유도 · 시그니처 | `pathway/` · `signatures/` |
-| [`src/ml/`](src/ml/) | 라벨 조립 · 기준선 · Trial · MLflow | `modeling/` · `improve/` · `tracking/` |
-| [`docs/pipeline/`](docs/pipeline/) | SHAP · 바이오마커 · 외부 검증 | (계획) |
-| [`docs/`](docs/) | 설계 문서 · 한 장 보고서 · 결과 포털 | `docs/` · `viewer/` |
+| [`src/ingestion/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/ingestion) | 데이터 찾기·accession 검증·내려받기 | `verify.py` · `fetch.sh` |
+| [`dashboard/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/dashboard) | 카탈로그(SSOT) · 큐레이션 · EDA · 대시보드 | `catalog/*.csv` · `app/` · `eda/` |
+| [`src/bulk/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/bulk) | DEG · scRNA 주석 · 디컨볼루션 | `deg/` · `decon/` |
+| [`src/pathway/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/pathway) | 경로 좌표 유도 · 시그니처 | `pathway/` · `signatures/` |
+| [`src/ml/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/ml) | 라벨 조립 · 기준선 · Trial · MLflow | `modeling/` · `improve/` · `tracking/` |
+| [`docs/pipeline/`](pipeline/ingestion.md) | SHAP · 바이오마커 · 외부 검증 | (계획) |
+| [`docs/`](README.md) | 설계 문서 · 한 장 보고서 · 결과 포털 | `docs/` · `viewer/` |
 
 루트에는 단계를 가로지르는 것만 둔다 — `paths.py`(공통 경로) · `config.yaml`(주분석 정의) ·
 `workflows/run_all.sh`(전체 재실행) · `requirements.txt`.
@@ -61,7 +61,7 @@
 | **S6** | 조직별 줄기세포 이질성 | scRNA-seq integration | Representation learning | 03 → 05 |
 | **S7** | 미분화 세포 탐지 | Cell annotation | Anomaly detection | 03 → 06 |
 
-각 연구의 범위·데이터·가설은 [`config.yaml`](config.yaml) 의 `studies:` 에 적는다.
+각 연구의 범위·데이터·가설은 `config.yaml` (지금은 없다) 의 `studies:` 에 적는다.
 **실행 전에** 적고, 결과를 본 뒤 바꾸지 않는다.
 
 S7(미분화 세포 탐지)은 세포치료 품질관리와 직결된다 — 잔존 미분화 세포는 기형종 위험 때문에
@@ -80,7 +80,7 @@ S7(미분화 세포 탐지)은 세포치료 품질관리와 직결된다 — 잔
 - 사전 등록한 기준선 **T00 = 0.1442** · 성공선 0.1226 · 달성 가능한 하한 0.0000
 
 **접은 것**: bulk 디컨볼루션으로 조성을 추정하는 길(F2). 추정 오차가 재려는 변화량보다
-2.4배 커서 "대조군과 같다고 찍기"를 못 이겼다 → [`src/singlecell/README.md`](src/singlecell/README.md)
+2.4배 커서 "대조군과 같다고 찍기"를 못 이겼다 → [`docs/analysis/decon.md`](analysis/decon.md)
 
 자세한 설계는 [`docs/design.md`](design.md),
 한 장 요약은 같은 폴더의 PDF.

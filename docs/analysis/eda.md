@@ -18,7 +18,7 @@
 | LIV-01 | d_wnt | r = −0.77 | **r = −0.84** |
 | STO-01_mouse | d_rspo · d_wnt | — | r = +0.53 |
 
-2026-11-30 인코딩을 배지 성분에서 유도하도록 바꾸면서 다시 계산했다 ([T00](../../improve/T00_baseline/) 참고).
+2026-11-30 인코딩을 배지 성분에서 유도하도록 바꾸면서 다시 계산했다 ([T00](../../experiments/T00_baseline/README.md) 참고).
 
 특히 **순서(ordinal)까지 맞는다.** STO-01_mouse에서 BMP 활성을 0 / +1 / +2로 매겼는데 PC1 평균이
 단계대로 간다: 0 → +0.252, +1(Noggin 제거) → +0.107, +2(Noggin 제거 + BMP4) → −0.243.
@@ -27,7 +27,7 @@
 ## 2. ~~LIV-01: R-spondin 제거는 영향이 훨씬 작다~~ → **틀렸다 (DEG가 뒤집음)**
 
 PC1에서 `d_wnt` r = −0.77인데 `d_rspo`는 r = +0.13이라, 처음엔 "R-spondin 제거는 영향이 작다"고 적었다.
-**[DEG](../../analysis/deg/README.md)의 표적 검증이 이를 뒤집었다** — R-spondin만 빼도 Wnt 표적은 Wnt3a 제거와
+**[DEG](deg.md)의 표적 검증이 이를 뒤집었다** — R-spondin만 빼도 Wnt 표적은 Wnt3a 제거와
 거의 같은 크기로 떨어진다(평균 logFC −2.71 vs −2.83, LGR5는 둘 다 −6 안팎).
 
 차이는 **전역 변화량**이다. R-spondin 제거는 DE 유전자가 879개, Wnt3a 제거+DKK는 3,198개다.
@@ -57,6 +57,6 @@ STO-01_human의 `d_mapk` r = −0.85도 같은 군이 BMP4를 함께 받으므�
 
 ## 다음
 
-- [조건별 DEG](../../analysis/deg/README.md) — 완료 (표적 유전자로 검증)
-- [디컨볼루션](../../analysis/decon/README.md) — 완료, 실패 (기준선 미달)
-- [T00 기준선](../../improve/T00_baseline/) — 완료 (MAE 0.0568, 하한 0.0000)
+- [조건별 DEG](deg.md) — 완료 (표적 유전자로 검증)
+- [디컨볼루션](decon.md) — 완료, 실패 (기준선 미달)
+- [T00 기준선](../../experiments/T00_baseline/README.md) — 완료 (MAE 0.0568, 하한 0.0000)

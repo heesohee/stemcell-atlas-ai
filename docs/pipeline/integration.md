@@ -5,8 +5,8 @@
 
 | 폴더 | 하는 일 | 상태 |
 |---|---|---|
-| [`pathway/`](pathway/) | 배지 성분 → 신호 경로 delta 유도 | 완료 |
-| [`signatures/`](signatures/) | 조건 반응 시그니처 · stemness 점수 | 계획 (S2) |
+| [`src/pathway/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/pathway) | 배지 성분 → 신호 경로 delta 유도 | 완료 |
+| `src/signatures/` (아직 없음) | 조건 반응 시그니처 · stemness 점수 | 계획 (S2) |
 
 ## 핵심: 경로 좌표는 유도하는 것이지 적는 것이 아니다
 

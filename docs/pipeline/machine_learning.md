@@ -4,9 +4,9 @@
 
 | 폴더 | 내용 |
 |---|---|
-| [`modeling/`](modeling/) | `dataset.py` 라벨 조립 · `evaluate.py` 지표와 기준선 |
-| [`improve/`](improve/) | Trial 하나당 폴더 하나 (사전 등록 README + run.py + results) |
-| [`tracking/`](tracking/) | MLflow 기록 |
+| [`src/ml/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/ml) | `dataset.py` 라벨 조립 · `evaluate.py` 지표와 기준선 |
+| [`experiments/`](../../experiments/README.md) | Trial 하나당 폴더 하나 (사전 등록 README + run.py + results) |
+| [`src/tracking/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/tracking) | MLflow 기록 |
 
 ## 지금 상태
 
@@ -21,7 +21,7 @@
 | 달성 가능한 하한 | **0.0000** |
 
 > ⚠ **2026-12-09: T01 보류.** 생쥐 주석이 포화돼 있다(EB 가 pit 0.996, unassigned 1.5%).
-> 이 상태로 학습하면 "분화 = pit" 을 외운다. [T00 README](improve/T00_baseline/README.md) 참고.
+> 이 상태로 학습하면 "분화 = pit" 을 외운다. [T00 README](../../experiments/T00_baseline/README.md) 참고.
 
 ## 규칙 (모든 Trial 공통)
 
@@ -42,7 +42,7 @@
 
 | Trial | 내용 | 상태 |
 |---|---|---|
-| [T00](improve/T00_baseline/) | 기준선 — 조건 벡터 → 세포 구성 | 완료 · **0.1442** |
+| [T00](../../experiments/T00_baseline/README.md) | 기준선 — 조건 벡터 → 세포 구성 | 완료 · **0.1442** |
 | T01 | 첫 모델 — 대조군 대비 조성 변화(Δ) 예측 | **보류** — 라벨 포화 먼저 |
 | T02 | LOMO — 경로 좌표가 분자를 넘어 일반화되나 | 계획 |
 

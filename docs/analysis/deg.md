@@ -34,7 +34,7 @@ Wnt 17/17, BMP 23/23이 맞는다. **Noggin 제거만으로도 BMP 표적이 올
 | minus_rspo | 879 | −2.71 |
 
 **전역 변화량은 3.6배 차이 나는데, Wnt 표적의 하락 폭은 거의 같다.** LGR5는 세 조건 모두 −6 ~ −8.
-그래서 PC1 상관(`d_rspo` r=+0.13)으로 "R-spondin은 영향이 작다"고 본 [EDA 결론](../../dataset/eda/README.md)은 틀렸다.
+그래서 PC1 상관(`d_rspo` r=+0.13)으로 "R-spondin은 영향이 작다"고 본 [EDA 결론](eda.md)은 틀렸다.
 간모세포 오가노이드에서 **R-spondin만 빼도 Wnt 출력은 Wnt3a를 뺀 것만큼 무너진다.**
 
 ## 3. 데이터가 큐레이션을 고쳤다 — NRC 조건

@@ -4,10 +4,10 @@
 
 | 폴더 | 내용 |
 |---|---|
-| [`catalog/`](catalog/) | **사람이 논문을 보고 적은 값** — 스크립트가 덮어쓰지 않는다 |
-| [`build/`](build/) | `data/raw/<id>` 원본 → `data/processed/{expr,sc}` |
-| [`eda/`](eda/) | 데이터셋별 탐색·QC → `results/eda` |
-| [`app/`](app/) | 대시보드 (FastAPI + 단일 HTML 스냅샷) |
+| [`data/metadata/`](../../data/metadata/README.md) | **사람이 논문을 보고 적은 값** — 스크립트가 덮어쓰지 않는다 |
+| [`src/preprocessing/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/preprocessing) | `data/raw/<id>` 원본 → `data/processed/{expr,sc}` |
+| [`src/preprocessing/eda_datasets.py`](https://github.com/heesohee/stemcell-atlas-ai/blob/main/src/preprocessing/eda_datasets.py) | 데이터셋별 탐색·QC → `results/eda` |
+| [`dashboard/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/dashboard) | 대시보드 (FastAPI + 단일 HTML 스냅샷) |
 
 ## 카탈로그 파일 5개
 

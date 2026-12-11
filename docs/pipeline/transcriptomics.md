@@ -4,8 +4,8 @@ Bulk RNA-seq 과 scRNA-seq 을 각각 그 데이터에 맞는 방법으로 분�
 
 | 폴더 | 하는 일 | 상태 |
 |---|---|---|
-| [`deg/`](deg/) | 조건별 DEG (limma). 입력 단위에 따라 방법을 가른다 | 검증 완료 |
-| [`decon/`](decon/) | scRNA 주석(조성 실측) · bulk 디컨볼루션 | 주석 OK · 디컨볼루션 **기각** |
+| [`src/bulk/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/bulk) | 조건별 DEG (limma). 입력 단위에 따라 방법을 가른다 | 검증 완료 |
+| [`src/singlecell/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/singlecell) · [`src/integration/`](https://github.com/heesohee/stemcell-atlas-ai/tree/main/src/integration) | scRNA 주석(조성 실측) · bulk 디컨볼루션 | 주석 OK · 디컨볼루션 **기각** |
 
 ## 단위에 따라 방법을 가른다
 
