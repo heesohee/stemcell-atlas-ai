@@ -23,6 +23,16 @@ toc: false
 가장 최근 결과는 [배양–생체 거리 사전 등록](docs/analysis/invivo_distance_prereg.md)의
 부록 B에 있다. 기준을 **돌리기 전에** 고정해 두고, 결과를 보고 고치지 않는다.
 
+## 그림으로 보는 현황
+
+수치는 전부 저장소의 실제 결과 파일에서 읽은 것이다. 예시용 합성값은 없다.
+
+![표본 64개가 생체 참조에서 얼마나 떨어져 있나. 점 하나가 배양 조건 하나다.
+회색 막대는 그 연구 안에서 거리가 움직인 폭 — 이 폭이 있어야 "조건이 거리를 바꾼다"를
+물어볼 수 있다.](docs/figures/premise_p2_distance_range.svg)
+
+![수집한 데이터 108건의 조직별 구성.](docs/figures/catalog_by_tissue.svg)
+
 ## 바로 볼 만한 문서
 
 ::: {.course-grid}

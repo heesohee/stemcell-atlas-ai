@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="452.707656pt" height="329.058781pt" viewBox="0 0 452.707656 329.058781" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T14:08:28.326462</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 329.058781 
+L 452.707656 329.058781 
+L 452.707656 0 
+L 0 0 
+L 0 329.058781 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 77.227656 291.443781 
+L 445.507656 291.443781 
+L 445.507656 30.875781 
+L 77.227656 30.875781 
+L 77.227656 291.443781 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M -108843.952457 279.599781 
+L 90.739935 279.599781 
+L 90.739935 263.415433 
+L -108843.952457 263.415433 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_4">
+    <path d="M -108843.952457 255.078042 
+L 100.472388 255.078042 
+L 100.472388 238.893694 
+L -108843.952457 238.893694 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_5">
+    <path d="M -108843.952457 230.556303 
+L 262.952149 230.556303 
+L 262.952149 214.371955 
+L -108843.952457 214.371955 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_6">
+    <path d="M -108843.952457 206.034564 
+L 268.943685 206.034564 
+L 268.943685 189.850216 
+L -108843.952457 189.850216 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_7">
+    <path d="M -108843.952457 181.512825 
+L 295.159741 181.512825 
+L 295.159741 165.328477 
+L -108843.952457 165.328477 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_8">
+    <path d="M -108843.952457 156.991086 
+L 334.510314 156.991086 
+L 334.510314 140.806738 
+L -108843.952457 140.806738 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_9">
+    <path d="M -108843.952457 132.469346 
+L 335.856335 132.469346 
+L 335.856335 116.284999 
+L -108843.952457 116.284999 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_10">
+    <path d="M -108843.952457 107.947607 
+L 342.464756 107.947607 
+L 342.464756 91.76326 
+L -108843.952457 91.76326 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_11">
+    <path d="M -108843.952457 83.425868 
+L 357.728411 83.425868 
+L 357.728411 67.24152 
+L -108843.952457 67.24152 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_12">
+    <path d="M -108843.952457 58.904129 
+L 360.985502 58.904129 
+L 360.985502 42.719781 
+L -108843.952457 42.719781 
+z
+" clip-path="url(#p36992a6bef)" style="fill: #8a9299"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m65faf14a7e" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m65faf14a7e" x="101.089654" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- $\mathdefault{10^{3}}$ -->
+      <g style="fill: currentColor" transform="translate(93.389654 307.068469)">
+       <text>
+        <tspan x="0" y="-0.276563" style="font-size: 11px; font-family:inherit; fill: currentColor">1</tspan>
+        <tspan x="3.927002" y="-0.276563" style="font-size: 11px; font-family:inherit; fill: currentColor">0</tspan>
+        <tspan x="10.960627" y="-4.421875" style="font-size: 7.7px; font-family:inherit; fill: currentColor">3</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m65faf14a7e" x="209.708839" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- $\mathdefault{10^{4}}$ -->
+      <g style="fill: currentColor" transform="translate(201.898839 307.068469)">
+       <text>
+        <tspan x="0" y="-0.298438" style="font-size: 11px; font-family:inherit; fill: currentColor">1</tspan>
+        <tspan x="3.927002" y="-0.298438" style="font-size: 11px; font-family:inherit; fill: currentColor">0</tspan>
+        <tspan x="10.960627" y="-4.44375" style="font-size: 7.7px; font-family:inherit; fill: currentColor">4</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m65faf14a7e" x="318.328024" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- $\mathdefault{10^{5}}$ -->
+      <g style="fill: currentColor" transform="translate(310.738024 306.958469)">
+       <text>
+        <tspan x="0" y="-0.353125" style="font-size: 11px; font-family:inherit; fill: currentColor">1</tspan>
+        <tspan x="3.927002" y="-0.353125" style="font-size: 11px; font-family:inherit; fill: currentColor">0</tspan>
+        <tspan x="10.960627" y="-4.498438" style="font-size: 7.7px; font-family:inherit; fill: currentColor">5</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m65faf14a7e" x="426.947208" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- $\mathdefault{10^{6}}$ -->
+      <g style="fill: currentColor" transform="translate(419.137208 307.068469)">
+       <text>
+        <tspan x="0" y="-0.276563" style="font-size: 11px; font-family:inherit; fill: currentColor">1</tspan>
+        <tspan x="3.927002" y="-0.276563" style="font-size: 11px; font-family:inherit; fill: currentColor">0</tspan>
+        <tspan x="10.960627" y="-4.421875" style="font-size: 7.7px; font-family:inherit; fill: currentColor">6</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <defs>
+       <path id="m645d7f7ffa" d="M 0 0 
+L 0 2 
+" style="stroke: currentColor; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="84.26433" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="90.563368" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="96.119513" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="133.787287" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="152.914176" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="166.48492" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="177.011206" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="185.611809" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="192.883514" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="199.182552" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="204.738698" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="242.406472" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="261.533361" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="275.104104" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="285.630391" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="294.230993" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="301.502699" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="307.801737" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="313.357882" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="351.025656" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="370.152545" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="383.723289" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="394.249575" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_28">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="402.850178" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="410.121883" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="416.420921" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m645d7f7ffa" x="421.977067" y="291.443781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="261.367656" y="320.693469" transform="rotate(-0 261.367656 320.693469)">줄기세포로 주석된 세포 수 (로그 눈금)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_32"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="275.676435" transform="rotate(-0 73.727656 275.676435)">heart</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_33"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="251.154696" transform="rotate(-0 73.727656 251.154696)">stomach</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_34"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="226.632957" transform="rotate(-0 73.727656 226.632957)">lung</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_35"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="202.111218" transform="rotate(-0 73.727656 202.111218)">liver</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_36"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="177.589479" transform="rotate(-0 73.727656 177.589479)">colon</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_37"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="153.06774" transform="rotate(-0 73.727656 153.06774)">small intestine</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_38"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="128.546001" transform="rotate(-0 73.727656 128.546001)">bone marrow</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_39"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="104.018246" transform="rotate(-0 73.727656 104.018246)">eye</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_40"/>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="79.502522" transform="rotate(-0 73.727656 79.502522)">blood</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_41"/>
+     <g id="text_15">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="73.727656" y="54.980783" transform="rotate(-0 73.727656 54.980783)">brain</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 77.227656 291.443781 
+L 445.507656 291.443781 
+" style="fill: none; stroke: currentColor; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="97.332885" y="274.441748" transform="rotate(-0 97.332885 274.441748)">803</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="107.065338" y="249.920009" transform="rotate(-0 107.065338 249.920009)">987</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="269.545099" y="225.39827" transform="rotate(-0 269.545099 225.39827)">30,916</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="275.536635" y="200.876531" transform="rotate(-0 275.536635 200.876531)">35,103</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="301.752691" y="176.354791" transform="rotate(-0 301.752691 176.354791)">61,193</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="341.103264" y="151.833052" transform="rotate(-0 341.103264 151.833052)">140,923</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="342.449285" y="127.311313" transform="rotate(-0 342.449285 127.311313)">145,002</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="349.057706" y="102.789574" transform="rotate(-0 349.057706 102.789574)">166,807</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="364.321361" y="78.267835" transform="rotate(-0 364.321361 78.267835)">230,536</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="367.578452" y="53.746096" transform="rotate(-0 367.578452 53.746096)">247,016</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 12.5px; font-family:inherit; text-anchor: start; fill: currentColor" x="77.227656" y="16.875781" transform="rotate(-0 77.227656 16.875781)">장기별 줄기세포 — 초록이 이 연구의 대상 장기</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p36992a6bef">
+   <rect x="77.227656" y="30.875781" width="368.28" height="260.568"/>
+  </clipPath>
+ </defs>
+</svg>

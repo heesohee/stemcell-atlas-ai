@@ -3,6 +3,10 @@
 공개 데이터를 찾고, accession 이 실재하는지 확인하고, 내려받는다.
 산출물은 **02 단계의 카탈로그**(`data/metadata/datasets.csv`)에 쌓인다.
 
+![카탈로그 108건의 조직별 구성. core 는 연구 질문에 바로 쓰는 것, extra 는 보류다.](../figures/catalog_by_tissue.svg)
+
+![같은 108건을 배양 형태로 나눈 것. 대부분이 오가노이드와 2D 분화이고, 사람 원본조직·아틀라스(초록)는 20건뿐이다.](../figures/catalog_by_culture.svg)
+
 | 파일 | 하는 일 |
 |---|---|
 | `verify.py` | 카탈로그의 accession 을 전수 조회해 `verified` 열을 채운다 |

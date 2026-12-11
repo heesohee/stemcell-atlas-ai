@@ -1,10 +1,21 @@
 /*-- scss:defaults --*/
+// 연구 노트 — 읽는 문서. 종이에 가까운 바탕, 세리프 제목, 강조는 딱 한 색.
 $font-family-sans-serif: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-$font-family-monospace: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
-$primary: #2a7f6f;
-$link-color: #1f6b5d;
-$body-color: #1f2a2e;
-$navbar-bg: #ffffff;
-$navbar-fg: #1f2a2e;
-$code-color: #b4405a;
-$border-radius: .6rem;
+$font-family-serif:      Cambria, "Bookman Old Style", "Noto Serif KR", Georgia, serif;
+$font-family-monospace:  "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+$body-bg:     #FBFAF7;   // 완전한 흰색이 아니라 종이빛
+$body-color:  #23282B;
+$primary:     #1F6B5D;   // 강조는 이 한 색만
+$link-color:  #1A5A4E;
+$code-color:  #9C4221;
+
+$navbar-bg: #FBFAF7;
+$navbar-fg: #23282B;
+$border-radius: .4rem;
+
+$font-size-root: 16px;
+$line-height-base: 1.8;
+
+/*-- scss:rules --*/
+h1, h2, h3, h4 { font-family: #{$font-family-serif}; }

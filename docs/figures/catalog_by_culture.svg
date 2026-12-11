@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="479.56625pt" height="256.80975pt" viewBox="0 0 479.56625 256.80975" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T14:08:28.212795</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 256.80975 
+L 479.56625 256.80975 
+L 479.56625 0 
+L 0 0 
+L 0 256.80975 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 126.40625 219.371781 
+L 472.36625 219.371781 
+L 472.36625 30.875781 
+L 126.40625 30.875781 
+L 126.40625 219.371781 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 126.40625 210.803781 
+L 150.368847 210.803781 
+L 150.368847 190.821873 
+L 126.40625 190.821873 
+z
+" clip-path="url(#pa7551850d9)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 126.40625 180.528163 
+L 174.331445 180.528163 
+L 174.331445 160.546255 
+L 126.40625 160.546255 
+z
+" clip-path="url(#pa7551850d9)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 126.40625 150.252545 
+L 198.294042 150.252545 
+L 198.294042 130.270636 
+L 126.40625 130.270636 
+z
+" clip-path="url(#pa7551850d9)" style="fill: #2e9b85"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 126.40625 119.976926 
+L 198.294042 119.976926 
+L 198.294042 99.995018 
+L 126.40625 99.995018 
+z
+" clip-path="url(#pa7551850d9)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 126.40625 89.701308 
+L 228.247289 89.701308 
+L 228.247289 69.7194 
+L 126.40625 69.7194 
+z
+" clip-path="url(#pa7551850d9)" style="fill: #8a9299"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 126.40625 59.425689 
+L 455.891964 59.425689 
+L 455.891964 39.443781 
+L 126.40625 39.443781 
+z
+" clip-path="url(#pa7551850d9)" style="fill: #8a9299"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m2169a7c44f" d="M 0 0 
+L 0 3.5 
+" style="stroke: currentColor; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2169a7c44f" x="126.40625" y="219.371781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="126.40625" y="234.709438" transform="rotate(-0 126.40625 234.709438)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m2169a7c44f" x="186.312744" y="219.371781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="186.312744" y="234.709438" transform="rotate(-0 186.312744 234.709438)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m2169a7c44f" x="246.219237" y="219.371781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="246.219237" y="234.709438" transform="rotate(-0 246.219237 234.709438)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m2169a7c44f" x="306.125731" y="219.371781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="306.125731" y="234.709438" transform="rotate(-0 306.125731 234.709438)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m2169a7c44f" x="366.032224" y="219.371781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="366.032224" y="234.709438" transform="rotate(-0 366.032224 234.709438)">40</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m2169a7c44f" x="425.938718" y="219.371781" style="fill: currentColor; stroke: currentColor; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="425.938718" y="234.709438" transform="rotate(-0 425.938718 234.709438)">50</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family:inherit; text-anchor: middle; fill: currentColor" x="299.38625" y="248.444438" transform="rotate(-0 299.38625 248.444438)">데이터셋 수</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="122.90625" y="204.981655" transform="rotate(-0 122.90625 204.981655)">2D culture</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="122.90625" y="174.706037" transform="rotate(-0 122.90625 174.706037)">atlas</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="122.90625" y="144.46909" transform="rotate(-0 122.90625 144.46909)">primary in vivo reference</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="122.90625" y="114.21066" transform="rotate(-0 122.90625 114.21066)">그 외</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="122.90625" y="83.879182" transform="rotate(-0 122.90625 83.879182)">2D differentiation</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="122.90625" y="53.603563" transform="rotate(-0 122.90625 53.603563)">organoid</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 126.40625 219.371781 
+L 472.36625 219.371781 
+" style="fill: none; stroke: currentColor; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="153.963237" y="203.746968" transform="rotate(-0 153.963237 203.746968)">4</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="177.925834" y="173.471349" transform="rotate(-0 177.925834 173.471349)">8</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="201.888432" y="143.195731" transform="rotate(-0 201.888432 143.195731)">12</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="201.888432" y="112.920113" transform="rotate(-0 201.888432 112.920113)">12</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="231.841679" y="82.644494" transform="rotate(-0 231.841679 82.644494)">17</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family:inherit; text-anchor: start; fill: currentColor" x="459.486354" y="52.368876" transform="rotate(-0 459.486354 52.368876)">55</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12.5px; font-family:inherit; text-anchor: start; fill: currentColor" x="126.40625" y="16.875781" transform="rotate(-0 126.40625 16.875781)">배양 형태 — 초록은 사람 원본조직·아틀라스</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa7551850d9">
+   <rect x="126.40625" y="30.875781" width="345.96" height="188.496"/>
+  </clipPath>
+ </defs>
+</svg>

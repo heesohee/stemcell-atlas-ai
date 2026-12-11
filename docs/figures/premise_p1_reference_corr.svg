@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.276pt" height="297.993062pt" viewBox="0 0 273.276 297.993062" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T14:08:28.377307</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 297.993062 
+L 273.276 297.993062 
+L 273.276 -0 
+L 0 -0 
+L 0 297.993062 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 49.86 259.48325 
+L 266.076 259.48325 
+L 266.076 43.26725 
+L 49.86 43.26725 
+L 49.86 259.48325 
+z
+" style="fill: none"/>
+   </g>
+   <g clip-path="url(#pb686be979c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAS0AAAEtCAYAAABd4zbuAAAEbklEQVR4nO3WIUoDYACGYScThOEJxKLNrl0Qi8Ur2EwatJoEm8XsEQw7hsy+ppeQgWCYV9D088LznOBLL99k7/FkvcGfXJ7djZ6Q8fr2MnpCynK+GD0hY3P0AID/EC0gRbSAFNECUkQLSBEtIEW0gBTRAlJEC0gRLSBFtIAU0QJSRAtIES0gRbSAFNECUkQLSBEtIEW0gBTRAlJEC0gRLSBFtIAU0QJSRAtIES0gRbSAFNECUkQLSBEtIEW0gBTRAlJEC0gRLSBFtIAU0QJSRAtIES0gRbSAFNECUkQLSBEtIEW0gBTRAlJEC0gRLSBFtIAU0QJSRAtIES0gRbSAFNECUkQLSBEtIEW0gBTRAlJEC0gRLSBFtIAU0QJSRAtIES0gRbSAFNECUkQLSBEtIEW0gBTRAlJEC0gRLSBFtIAU0QJSRAtIES0gZTqb7YzekLH6+R49IWM5X4yekHJ4cTx6QoanBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkDK9GD/aPSGjKf769ETMm4fnkdPSJltbY+ekOFpASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaRMNk5316NHVJzfXI2ekPHx+T56Qspq9TV6QoanBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpAiWkCKaAEpogWkiBaQIlpAimgBKaIFpIgWkCJaQIpoASmiBaSIFpDyCwERGztfXR2qAAAAAElFTkSuQmCC" id="imagea9d5150671" transform="scale(1 -1) translate(0 -216.72)" x="49.86" y="-42.76325" width="216.72" height="216.72"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family:inherit; fill: currentColor" transform="translate(59.16746 280.097856) rotate(-30)">lung</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family:inherit; fill: currentColor" transform="translate(109.363317 282.325356) rotate(-30)">heart</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family:inherit; fill: currentColor" transform="translate(167.340953 280.060044) rotate(-30)">liver</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family:inherit; fill: currentColor" transform="translate(204.552789 289.783872) rotate(-30)">stomach</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="46.36" y="74.463078" transform="rotate(-0 46.36 74.463078)">lung</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="46.36" y="128.517078" transform="rotate(-0 46.36 128.517078)">heart</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="46.36" y="182.571078" transform="rotate(-0 46.36 182.571078)">liver</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family:inherit; text-anchor: end; fill: currentColor" x="46.36" y="236.625078" transform="rotate(-0 46.36 236.625078)">stomach</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="76.887" y="73.391398" transform="rotate(-0 76.887 73.391398)">1.00</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #16211a" x="130.941" y="73.391398" transform="rotate(-0 130.941 73.391398)">0.59</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="184.995" y="73.391398" transform="rotate(-0 184.995 73.391398)">0.72</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="239.049" y="73.391398" transform="rotate(-0 239.049 73.391398)">0.77</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #16211a" x="76.887" y="127.445398" transform="rotate(-0 76.887 127.445398)">0.59</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="130.941" y="127.445398" transform="rotate(-0 130.941 127.445398)">1.00</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #16211a" x="184.995" y="127.445398" transform="rotate(-0 184.995 127.445398)">0.47</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #16211a" x="239.049" y="127.445398" transform="rotate(-0 239.049 127.445398)">0.44</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="76.887" y="181.499398" transform="rotate(-0 76.887 181.499398)">0.72</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #16211a" x="130.941" y="181.499398" transform="rotate(-0 130.941 181.499398)">0.47</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="184.995" y="181.499398" transform="rotate(-0 184.995 181.499398)">1.00</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="239.049" y="181.499398" transform="rotate(-0 239.049 181.499398)">0.71</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="76.887" y="235.553398" transform="rotate(-0 76.887 235.553398)">0.77</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #16211a" x="130.941" y="235.553398" transform="rotate(-0 130.941 235.553398)">0.44</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="184.995" y="235.553398" transform="rotate(-0 184.995 235.553398)">0.71</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.5px; font-family:inherit; text-anchor: middle; fill: #f2f7f4" x="239.049" y="235.553398" transform="rotate(-0 239.049 235.553398)">1.00</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 12px; font-family:inherit; fill: currentColor" transform="translate(49.86 16.4175)">P1 — 장기 참조가 서로 구별되는가</text>
+    <text style="font-size: 12px; font-family:inherit; fill: currentColor" transform="translate(49.86 29.26725)">최대 비대각 ρ = 0.768 (기준 &lt; 0.95)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb686be979c">
+   <rect x="49.86" y="43.26725" width="216.216" height="216.216"/>
+  </clipPath>
+ </defs>
+</svg>
